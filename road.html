@@ -1,0 +1,967 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chapter I: Where I&#39;ve Been — Open Sesame</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ac1b043b41c53b83===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#E9C176',
+        'on-primary': '#261900',
+        'primary-container': '#C5A059',
+        'on-primary-container': '#261900',
+        'secondary': '#D9C4A0',
+        'on-secondary': '#3C2E15',
+        'secondary-container': '#534529',
+        'on-secondary-container': '#F6E0BA',
+        'tertiary': '#B0C6F9',
+        'on-tertiary': '#173059',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'background': '#090E1C',
+        'on-background': '#F4EFE6',
+        'surface': '#0E1321',
+        'surface-dim': '#090E1C',
+        'surface-bright': '#252A39',
+        'surface-container-lowest': '#090E1C',
+        'surface-container-low': '#161B2A',
+        'surface-container': '#1A1F2E',
+        'surface-container-high': '#252A39',
+        'surface-container-highest': '#303444',
+        'on-surface': '#F4EFE6',
+        'on-surface-variant': '#D1C5B4',
+        'outline': '#9A8F80',
+        'outline-variant': '#4E4639',
+        'ivory': '#F4EFE6',
+        'antique-gold': '#C5A059',
+        'midnight-deep': '#090E1C',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '72px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.8px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '220ms',
+        'threshold-glow': '600ms',
+        'door-open': '1200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'threshold-glow': '0ms',
+        'door-open': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'threshold-glow': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'door-open': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;family=Raleway:wght@300;400;500;600&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    .chamber-atmosphere {
+      background: radial-gradient(circle at 50% 40%, rgba(22, 30, 52, 0.55) 0%, rgba(14, 19, 33, 0.94) 58%, #090E1C 92%);
+    }
+
+    .checkpoint-stage {
+      transition: transform 650ms cubic-bezier(0.22, 1, 0.36, 1), opacity 480ms cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform, opacity;
+    }
+
+    .checkpoint-stage.is-zooming-out {
+      transform: scale(1.16) translateY(18px);
+      opacity: 0;
+    }
+
+    .checkpoint-stage.is-entering {
+      transform: scale(0.90) translateY(-10px);
+      opacity: 0;
+    }
+
+    .cp-photo-frame {
+      transition: opacity 380ms cubic-bezier(0.22, 1, 0.36, 1), filter 380ms cubic-bezier(0.22, 1, 0.36, 1), transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, filter, transform;
+    }
+
+    .cp-photo-frame.is-dissolving {
+      opacity: 0;
+      filter: blur(6px);
+      transform: scale(1.03);
+    }
+
+    .chapter-link {
+      position: relative;
+    }
+    .chapter-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 100%;
+      height: 1px;
+      background-color: #E9C176;
+      transform: scaleX(0);
+      transform-origin: right center;
+      transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .chapter-link:hover::after,
+    .chapter-link[aria-current="true"]::after {
+      transform: scaleX(1);
+      transform-origin: left center;
+    }
+  </style>
+<style>
+    #horizons-map-panel {overflow-y:auto; align-items:safe center; min-height:0}
+    #horizons-map-panel > div {flex-shrink:0}
+    @media(max-width:760px){
+      body header {flex-direction:column; gap:12px; padding:16px 8px}
+      header nav[aria-label] {gap:12px; text-align:center}
+      header nav a.chapter-link {font-size:11px; line-height:1.35; letter-spacing:0}
+      body main, body .story-section, body footer {padding-inline:16px}
+      body footer {gap:8px; flex-wrap:wrap; justify-content:center}
+      body .door-stage {max-width:88vw}
+      body .story-section {padding-top:120px; padding-bottom:160px}
+      .story-section .cp-photo-frame {height:110px}
+      #horizons-map-panel {padding:8px}
+    }
+    @media(prefers-reduced-motion:reduce){*{transition-duration:0s!important; animation:none!important; scroll-behavior:auto!important}}
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary overflow-x-hidden">
+
+  <div class="relative min-h-screen w-full flex flex-col justify-between chamber-atmosphere overflow-hidden">
+
+    <!-- 3D Perspective Road & Passing Surroundings Canvas -->
+    <canvas id="road-canvas" class="pointer-events-none fixed inset-0 w-full h-full z-0" aria-hidden="true" width="1600" height="1280"></canvas>
+
+    <!-- Cursor-Following Golden Dust Particles -->
+    <canvas id="particle-canvas" class="pointer-events-none fixed inset-0 w-full h-full z-30" aria-hidden="true" width="1600" height="1280"></canvas>
+
+    <!-- Top Understated Navigation (Shell Parity) -->
+    <header class="relative z-30 w-full px-page-margin pt-gutter-xl pb-gutter-md flex items-center justify-between">
+      <div class="flex items-center gap-gutter-md">
+        <span class="inline-block w-2 h-2 rounded-full bg-primary" aria-hidden="true"></span>
+        <div class="flex flex-col">
+          <span class="font-label text-label-md text-on-surface uppercase tracking-widest" data-design-text-token="label-md">Pristine Sitaula</span>
+          
+        </div>
+      </div>
+
+      <nav aria-label="Story Chapters" class="flex items-center gap-gutter-xl">
+        <a href="road.html" aria-current="true" class="chapter-link font-label text-label-md text-primary transition-colors duration-state-change ease-state-change uppercase tracking-widest">
+          <span data-design-text-token="label-md">Where I&#39;ve Been</span>
+        </a>
+        <a href="climb.html" class="chapter-link font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change uppercase tracking-widest">
+          <span data-design-text-token="label-md">Where I Could Go</span>
+        </a>
+        <a href="summit.html" class="chapter-link font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change uppercase tracking-widest">
+          <span data-design-text-token="label-md">What We Can Build</span>
+        </a>
+      </nav>
+    </header>
+
+    <!-- Immersive Road Checkpoint Stage -->
+    <main class="relative z-20 flex-1 w-full max-w-5xl mx-auto px-page-margin py-gutter-lg flex flex-col justify-between">
+
+      <!-- Chapter I Title & Road Progress Scrubber -->
+      
+
+      <!-- Active Stop Lockup (Photo + Text at each stop along the road) -->
+      <section aria-live="polite" class="flex-1 flex flex-col items-center justify-center py-gutter-lg">
+        <article id="checkpoint-stage" class="checkpoint-stage w-full max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center px-gutter-md py-gutter-lg">
+
+          <!-- Photo Frame for this Stop -->
+          <div class="md:col-span-6 w-full">
+            <div id="cp-photo-frame" class="cp-photo-frame relative aspect-[4/3] w-full bg-surface-container-low/80 border border-outline-variant/60 rounded-sm overflow-hidden flex items-center justify-center">
+              <img id="cp-image" src alt class="hidden w-full h-full object-cover">
+              <div id="cp-image-placeholder" class="flex flex-col items-center justify-center text-center p-gutter-lg gap-gutter-sm">
+                <span class="material-symbols-outlined text-headline-lg text-primary/70" aria-hidden="true">smart_toy</span>
+                <span id="cp-photo-label" class="font-label text-label-sm text-outline uppercase tracking-widest" data-design-text-token="label-sm">Stop 01 · Robotics</span>
+              </div>
+              <!-- Subtle antique-gold corner accents -->
+              <span class="pointer-events-none absolute top-2 left-2 w-3 h-3 border-t border-l border-primary/50" aria-hidden="true"></span>
+              <span class="pointer-events-none absolute top-2 right-2 w-3 h-3 border-t border-r border-primary/50" aria-hidden="true"></span>
+              <span class="pointer-events-none absolute bottom-2 left-2 w-3 h-3 border-b border-l border-primary/50" aria-hidden="true"></span>
+              <span class="pointer-events-none absolute bottom-2 right-2 w-3 h-3 border-b border-r border-primary/50" aria-hidden="true"></span>
+            </div>
+          </div>
+
+          <!-- Editorial Text for this Stop -->
+          <div class="md:col-span-6 flex flex-col items-start text-left gap-gutter-md">
+            <h2 id="cp-title" class="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              01. The First Spark.</h2>
+
+            <!-- COMPONENT: typography-body -->
+            <p id="cp-body" data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty max-w-prose">My first programs moved off the screen. With block code, a micro:bit and LEGO robots, I could watch a set of instructions turn into motion.</p>
+
+            <span id="cp-tags" class="font-label text-label-sm text-outline uppercase tracking-widest pt-gutter-xs" data-design-text-token="label-sm">
+              Block Code · Microbit · LEGO robotics</span>
+          </div>
+
+        </article>
+      </section>
+
+      <!-- Bottom Road Progression Controls -->
+      <footer class="flex flex-col sm:flex-row items-center justify-between gap-gutter-lg pt-gutter-md pb-gutter-md border-t border-outline-variant/40">
+        <div class="flex items-center gap-gutter-lg">
+          <a href="index.html" class="inline-flex items-center gap-gutter-sm font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change uppercase tracking-widest">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-md">Home screen</span>
+          </a>
+
+          <button id="prev-cp-btn" type="button" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change uppercase tracking-widest disabled:opacity-30 disabled:pointer-events-none" disabled>
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">chevron_left</span>
+            <span data-design-text-token="label-md">Previous</span>
+          </button>
+        </div>
+
+        <!-- COMPONENT: button-primary -->
+        <button id="next-cp-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md bg-surface-container-low border border-primary-container text-primary rounded-sm uppercase tracking-widest transition-colors duration-state-change ease-state-change hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary disabled:opacity-40 disabled:pointer-events-none">
+          <span id="next-cp-label" class="font-label text-label-lg" data-design-text-token="label-lg">Travel to Next Checkpoint</span>
+          <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+        </button>
+      </footer>
+
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      // 1. 3D Perspective Road & Passing Surroundings Engine
+      const roadCanvas = document.getElementById('road-canvas');
+      const particleCanvas = document.getElementById('particle-canvas');
+
+      let baseSpeed = 0;
+      let targetSpeed = 0;
+      let travelOffset = 0;
+      let currentIdx = 0;
+
+      if (roadCanvas) {
+        const rCtx = roadCanvas.getContext('2d');
+        let rw = 0;
+        let rh = 0;
+
+        // Deterministic starfield & subtle constellation nodes in the night sky
+        const stars = [];
+        const STAR_COUNT = 110;
+        for (let s = 0; s < STAR_COUNT; s++) {
+          const seed1 = Math.sin(s * 12.9898) * 43758.5453;
+          const seed2 = Math.sin(s * 78.233) * 43758.5453;
+          stars.push({
+            xFrac: seed1 - Math.floor(seed1),
+            yFrac: (seed2 - Math.floor(seed2)) * 0.43,
+            r: 0.5 + (s % 4) * 0.42,
+            phase: s * 0.7,
+            isKey: s % 11 === 0
+          });
+        }
+
+        // Flanking architectural monoliths / lantern pylons along the road
+        const props = [];
+        const PROP_COUNT = 18;
+        for (let i = 0; i < PROP_COUNT; i++) {
+          props.push({
+            z: (i + 1) / PROP_COUNT, // 0 = horizon, 1 = camera
+            side: i % 2 === 0 ? -1 : 1,
+            heightFactor: 0.75 + (i % 3) * 0.22
+          });
+        }
+
+        function resizeRoad() {
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          rw = window.innerWidth;
+          rh = window.innerHeight;
+          roadCanvas.width = rw * dpr;
+          roadCanvas.height = rh * dpr;
+          rCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        function drawCheckpointGate(vx, vy, roadHalfNear, roadHalfFar, z, meta, isActive) {
+          if (z <= 0.03 || z >= 1.15) return;
+          const p = Math.pow(Math.min(z, 1.12), 2.4);
+          const yBase = vy + p * (rh - vy);
+          const roadHalf = roadHalfFar + p * (roadHalfNear - roadHalfFar);
+
+          // Fade in from horizon and fade out right as camera passes through
+          let alpha = Math.min(1, z * 2.4);
+          if (z > 0.92) {
+            alpha *= Math.max(0, 1 - (z - 0.92) / 0.22);
+          }
+          if (alpha <= 0.01) return;
+
+          const pierW = Math.max(3, 6 + p * 22);
+          const archRadius = roadHalf + pierW * 0.35;
+          const pierH = Math.max(18, 28 + p * 175);
+          const springY = yBase - pierH;
+          const leftX = vx - roadHalf - pierW * 0.5;
+          const rightX = vx + roadHalf + pierW * 0.5;
+
+          rCtx.save();
+
+          // Subtle threshold pool of lantern light on the stone road beneath the gate
+          const poolGrad = rCtx.createRadialGradient(vx, yBase, 2, vx, yBase, roadHalf * 1.15);
+          poolGrad.addColorStop(0, `rgba(233, 193, 118, ${(alpha * (isActive ? 0.16 : 0.07)).toFixed(3)})`);
+          poolGrad.addColorStop(1, 'rgba(233, 193, 118, 0)');
+          rCtx.fillStyle = poolGrad;
+          rCtx.beginPath();
+          rCtx.ellipse(vx, yBase, roadHalf * 1.1, Math.max(4, p * 26), 0, 0, Math.PI * 2);
+          rCtx.fill();
+
+          // Left & Right Stone Piers
+          rCtx.fillStyle = `rgba(14, 19, 33, ${(alpha * 0.92).toFixed(3)})`;
+          rCtx.fillRect(leftX - pierW / 2, springY, pierW, pierH);
+          rCtx.fillRect(rightX - pierW / 2, springY, pierW, pierH);
+
+          // Ornate Arch Span connecting the two piers
+          rCtx.strokeStyle = `rgba(197, 160, 89, ${(alpha * (isActive ? 0.78 : 0.42)).toFixed(3)})`;
+          rCtx.lineWidth = Math.max(1, 1.2 + p * 3.5);
+          rCtx.beginPath();
+          rCtx.arc(vx, springY, archRadius, Math.PI, 0, false);
+          rCtx.stroke();
+
+          // Inner delicate arch filigree line
+          if (archRadius > 14) {
+            rCtx.strokeStyle = `rgba(233, 193, 118, ${(alpha * (isActive ? 0.45 : 0.2)).toFixed(3)})`;
+            rCtx.lineWidth = Math.max(0.6, 0.7 + p * 1.2);
+            rCtx.beginPath();
+            rCtx.arc(vx, springY, archRadius - (2 + p * 7), Math.PI, 0, false);
+            rCtx.stroke();
+          }
+
+          // Pier inner rim-light & lantern sconces
+          rCtx.strokeStyle = `rgba(233, 193, 118, ${(alpha * (isActive ? 0.7 : 0.35)).toFixed(3)})`;
+          rCtx.lineWidth = Math.max(0.8, 1 + p * 1.4);
+          rCtx.beginPath();
+          rCtx.moveTo(leftX + pierW / 2, springY);
+          rCtx.lineTo(leftX + pierW / 2, yBase);
+          rCtx.moveTo(rightX - pierW / 2, springY);
+          rCtx.lineTo(rightX - pierW / 2, yBase);
+          rCtx.stroke();
+
+          const sconceR = 1.5 + p * 4.5;
+          [leftX, rightX].forEach(function (sx) {
+            const sg = rCtx.createRadialGradient(sx, springY, 0, sx, springY, sconceR * 3.2);
+            sg.addColorStop(0, `rgba(255, 239, 215, ${(alpha * 0.9).toFixed(3)})`);
+            sg.addColorStop(0.4, `rgba(233, 193, 118, ${(alpha * 0.45).toFixed(3)})`);
+            sg.addColorStop(1, 'rgba(233, 193, 118, 0)');
+            rCtx.fillStyle = sg;
+            rCtx.beginPath();
+            rCtx.arc(sx, springY, sconceR * 3.2, 0, Math.PI * 2);
+            rCtx.fill();
+          });
+
+          // Keystone Numeral Plaque at the crown of the arch
+          const crownY = springY - archRadius;
+          if (p > 0.08 && crownY > 24) {
+            const plaqueW = 18 + p * 44;
+            const plaqueH = 10 + p * 18;
+            rCtx.fillStyle = `rgba(9, 14, 28, ${(alpha * 0.94).toFixed(3)})`;
+            rCtx.strokeStyle = `rgba(233, 193, 118, ${(alpha * (isActive ? 0.85 : 0.45)).toFixed(3)})`;
+            rCtx.lineWidth = Math.max(0.8, 0.8 + p * 0.9);
+            rCtx.beginPath();
+            rCtx.rect(vx - plaqueW / 2, crownY - plaqueH / 2, plaqueW, plaqueH);
+            rCtx.fill();
+            rCtx.stroke();
+
+            const fontSize = Math.max(8, Math.round(7 + p * 10));
+            rCtx.font = `500 ${fontSize}px "Source Code Pro", monospace`;
+            rCtx.textAlign = 'center';
+            rCtx.textBaseline = 'middle';
+            rCtx.fillStyle = `rgba(233, 193, 118, ${(alpha * (isActive ? 0.95 : 0.6)).toFixed(3)})`;
+            rCtx.fillText(meta.num, vx, crownY + 0.5);
+          }
+
+          rCtx.restore();
+        }
+
+        function drawRoad() {
+          rCtx.clearRect(0, 0, rw, rh);
+
+          // Smooth velocity easing (surges between stops, rests at 0 on arrival)
+          baseSpeed += (targetSpeed - baseSpeed) * 0.09;
+          if (Math.abs(baseSpeed) < 0.0001 && targetSpeed === 0) baseSpeed = 0;
+          travelOffset = (travelOffset + baseSpeed + 1) % 1;
+
+          const vx = rw * 0.5;
+          const vy = rh * 0.44; // Horizon vanishing point
+          const now = Date.now() * 0.0012;
+
+          // Deep Nocturnal Starlit Night Sky (replacing sunset)
+          const skyGrad = rCtx.createLinearGradient(0, 0, 0, vy);
+          skyGrad.addColorStop(0, '#040711');
+          skyGrad.addColorStop(0.55, '#090E1C');
+          skyGrad.addColorStop(1, '#121A30');
+          rCtx.fillStyle = skyGrad;
+          rCtx.fillRect(0, 0, rw, vy + 2);
+
+          // Subtle cool midnight celestial mist along the horizon
+          const mistGrad = rCtx.createRadialGradient(vx, vy, 8, vx, vy, rw * 0.55);
+          mistGrad.addColorStop(0, 'rgba(176, 198, 249, 0.10)');
+          mistGrad.addColorStop(0.45, 'rgba(22, 30, 52, 0.16)');
+          mistGrad.addColorStop(1, 'rgba(9, 14, 28, 0)');
+          rCtx.fillStyle = mistGrad;
+          rCtx.fillRect(0, 0, rw, vy + 2);
+
+          // Twinkling Starfield & Faint Constellation Lines
+          rCtx.strokeStyle = 'rgba(176, 198, 249, 0.08)';
+          rCtx.lineWidth = 0.75;
+          let prevKey = null;
+          for (let s = 0; s < stars.length; s++) {
+            const st = stars[s];
+            const sx = st.xFrac * rw;
+            const sy = st.yFrac * rh;
+            const twinkle = 0.45 + 0.55 * Math.sin(now + st.phase);
+            const alpha = (st.isKey ? 0.65 : 0.35) * twinkle;
+
+            if (st.isKey) {
+              if (prevKey && Math.hypot(sx - prevKey.x, sy - prevKey.y) < rw * 0.22) {
+                rCtx.beginPath();
+                rCtx.moveTo(prevKey.x, prevKey.y);
+                rCtx.lineTo(sx, sy);
+                rCtx.stroke();
+              }
+              prevKey = { x: sx, y: sy };
+            }
+
+            rCtx.beginPath();
+            rCtx.arc(sx, sy, st.r, 0, Math.PI * 2);
+            rCtx.fillStyle = st.isKey
+              ? `rgba(233, 193, 118, ${alpha.toFixed(3)})`
+              : `rgba(244, 239, 230, ${alpha.toFixed(3)})`;
+            rCtx.fill();
+          }
+
+          // Distant Nocturnal Architectural Ridge / Sanctuary Silhouette on the Horizon
+          rCtx.fillStyle = '#070B16';
+          rCtx.beginPath();
+          rCtx.moveTo(0, vy);
+          rCtx.lineTo(rw * 0.12, vy - 18);
+          rCtx.lineTo(rw * 0.24, vy - 8);
+          rCtx.lineTo(rw * 0.36, vy - 26);
+          rCtx.lineTo(vx - 34, vy - 10);
+          rCtx.lineTo(vx - 22, vy - 34);
+          rCtx.lineTo(vx, vy - 44);
+          rCtx.lineTo(vx + 22, vy - 34);
+          rCtx.lineTo(vx + 34, vy - 10);
+          rCtx.lineTo(rw * 0.64, vy - 26);
+          rCtx.lineTo(rw * 0.76, vy - 8);
+          rCtx.lineTo(rw * 0.88, vy - 18);
+          rCtx.lineTo(rw, vy);
+          rCtx.closePath();
+          rCtx.fill();
+
+          // Ground plane below horizon
+          const groundGrad = rCtx.createLinearGradient(0, vy, 0, rh);
+          groundGrad.addColorStop(0, '#090E1C');
+          groundGrad.addColorStop(0.35, '#0C1222');
+          groundGrad.addColorStop(1, '#060913');
+          rCtx.fillStyle = groundGrad;
+          rCtx.fillRect(0, vy, rw, rh - vy);
+
+          // Perspective Road Surface
+          const roadHalfNear = rw * 0.26;
+          const roadHalfFar = 14;
+          const roadGrad = rCtx.createLinearGradient(0, vy, 0, rh);
+          roadGrad.addColorStop(0, 'rgba(22, 30, 52, 0.55)');
+          roadGrad.addColorStop(0.35, 'rgba(22, 27, 42, 0.88)');
+          roadGrad.addColorStop(1, 'rgba(9, 14, 28, 0.96)');
+
+          rCtx.beginPath();
+          rCtx.moveTo(vx - roadHalfFar, vy);
+          rCtx.lineTo(vx + roadHalfFar, vy);
+          rCtx.lineTo(vx + roadHalfNear, rh);
+          rCtx.lineTo(vx - roadHalfNear, rh);
+          rCtx.closePath();
+          rCtx.fillStyle = roadGrad;
+          rCtx.fill();
+
+          // Luminous Antique-Gold Road Edges
+          rCtx.strokeStyle = 'rgba(233, 193, 118, 0.42)';
+          rCtx.lineWidth = 1.5;
+          rCtx.beginPath();
+          rCtx.moveTo(vx - roadHalfFar, vy);
+          rCtx.lineTo(vx - roadHalfNear, rh);
+          rCtx.moveTo(vx + roadHalfFar, vy);
+          rCtx.lineTo(vx + roadHalfNear, rh);
+          rCtx.stroke();
+
+          // Receding Centerline & Crosswalk/Milestone Markers
+          const markerCount = 12;
+          for (let m = 0; m < markerCount; m++) {
+            const t = ((m / markerCount) + travelOffset) % 1;
+            const p = Math.pow(t, 2.35); // Perspective foreshortening
+            const y = vy + p * (rh - vy);
+            const halfW = roadHalfFar + p * (roadHalfNear - roadHalfFar);
+            const alpha = Math.min(0.45, p * 0.55);
+
+            // Subtle horizontal stone joint across road
+            rCtx.strokeStyle = `rgba(197, 160, 89, ${(alpha * 0.35).toFixed(3)})`;
+            rCtx.lineWidth = 1;
+            rCtx.beginPath();
+            rCtx.moveTo(vx - halfW, y);
+            rCtx.lineTo(vx + halfW, y);
+            rCtx.stroke();
+
+            // Center glowing dash
+            const dashLen = 6 + p * 26;
+            if (y + dashLen < rh) {
+              rCtx.strokeStyle = `rgba(233, 193, 118, ${(alpha * 0.85).toFixed(3)})`;
+              rCtx.lineWidth = 1 + p * 2;
+              rCtx.beginPath();
+              rCtx.moveTo(vx, y);
+              rCtx.lineTo(vx, y + dashLen * 0.55);
+              rCtx.stroke();
+            }
+          }
+
+          // Passing Surroundings: Flanking Architectural Monoliths & Lantern Pylons
+          props.forEach(function (prop) {
+            prop.z += baseSpeed * 1.15;
+            if (prop.z > 1) {
+              prop.z -= 1;
+            }
+          });
+          const sorted = props.slice().sort(function (a, b) { return a.z - b.z; });
+
+          sorted.forEach(function (prop) {
+            const p = Math.pow(prop.z, 2.4);
+            const yBase = vy + p * (rh - vy);
+            const roadHalf = roadHalfFar + p * (roadHalfNear - roadHalfFar);
+            const xOffset = roadHalf + (16 + p * 170);
+            const px = vx + prop.side * xOffset;
+
+            const pillarW = 4 + p * 26;
+            const pillarH = (24 + p * 240) * prop.heightFactor;
+            const alpha = Math.min(0.85, 0.08 + p * 0.82);
+
+            // Dark midnight monolith silhouette
+            rCtx.fillStyle = `rgba(16, 21, 36, ${alpha.toFixed(3)})`;
+            rCtx.fillRect(px - pillarW / 2, yBase - pillarH, pillarW, pillarH);
+
+            // Golden rim-light on the inner edge facing the road
+            const innerX = prop.side === -1 ? px + pillarW / 2 : px - pillarW / 2;
+            rCtx.strokeStyle = `rgba(233, 193, 118, ${(alpha * 0.55).toFixed(3)})`;
+            rCtx.lineWidth = 1 + p * 1.2;
+            rCtx.beginPath();
+            rCtx.moveTo(innerX, yBase - pillarH);
+            rCtx.lineTo(innerX, yBase);
+            rCtx.stroke();
+
+            // Subtle lantern crown on top of each monolith
+            const crownR = 1.5 + p * 4;
+            rCtx.beginPath();
+            rCtx.arc(px, yBase - pillarH - crownR * 1.5, crownR, 0, Math.PI * 2);
+            rCtx.fillStyle = `rgba(233, 193, 118, ${(alpha * 0.75).toFixed(3)})`;
+            rCtx.fill();
+          });
+
+          requestAnimationFrame(drawRoad);
+        }
+
+        window.addEventListener('resize', resizeRoad);
+        resizeRoad();
+        const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!prefersReduced) {
+          requestAnimationFrame(drawRoad);
+        } else {
+          drawRoad();
+        }
+      }
+
+      // 2. Cursor-Following Golden Dust Particles
+      let spawnGoldDissolve = null;
+
+      if (particleCanvas) {
+        const ctx = particleCanvas.getContext('2d');
+        let width = 0;
+        let height = 0;
+        let particles = [];
+        let dissolveParticles = [];
+        const PARTICLE_COUNT = 60;
+        const mouse = { x: 0, y: 0, active: false };
+
+        function resize() {
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          width = window.innerWidth;
+          height = window.innerHeight;
+          particleCanvas.width = width * dpr;
+          particleCanvas.height = height * dpr;
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        function createParticle(randomY) {
+          const depth = Math.random();
+          return {
+            x: Math.random() * width,
+            y: randomY ? Math.random() * height : height + 16,
+            r: 0.6 + depth * 2.2,
+            vy: -(0.10 + depth * 0.34),
+            vx: (Math.random() - 0.5) * (0.10 + depth * 0.20),
+            alpha: 0.12 + depth * 0.38,
+            depth: depth,
+            phase: Math.random() * Math.PI * 2
+          };
+        }
+
+        function initParticles() {
+          resize();
+          particles = Array.from({ length: PARTICLE_COUNT }, () => createParticle(true));
+        }
+
+        spawnGoldDissolve = function (el) {
+          if (!el) return;
+          const rect = el.getBoundingClientRect();
+          if (rect.width === 0 || rect.height === 0) return;
+
+          const cols = 16;
+          const rows = 12;
+          const cx = rect.left + rect.width * 0.5;
+          const cy = rect.top + rect.height * 0.5;
+
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              const px = rect.left + ((c + Math.random() * 0.85) / cols) * rect.width;
+              const py = rect.top + ((r + Math.random() * 0.85) / rows) * rect.height;
+              const dx = px - cx;
+              const dy = py - cy;
+              const angle = Math.atan2(dy, dx) + (Math.random() - 0.5) * 0.55;
+              const speed = 0.6 + Math.random() * 2.4;
+
+              dissolveParticles.push({
+                x: px,
+                y: py,
+                vx: Math.cos(angle) * speed + (Math.random() - 0.35) * 0.9,
+                vy: Math.sin(angle) * speed - (0.6 + Math.random() * 1.4),
+                r: 1.0 + Math.random() * 2.4,
+                life: 0,
+                maxLife: 46 + Math.random() * 34,
+                glow: Math.random() > 0.58,
+                phase: Math.random() * Math.PI * 2
+              });
+            }
+          }
+        };
+
+        window.addEventListener('mousemove', function (e) {
+          mouse.x = e.clientX;
+          mouse.y = e.clientY;
+          mouse.active = true;
+        });
+
+        window.addEventListener('mouseleave', function () {
+          mouse.active = false;
+        });
+
+        function drawParticles() {
+          ctx.clearRect(0, 0, width, height);
+          const now = Date.now() * 0.0014;
+
+          // Ambient cursor-following dust
+          for (let i = 0; i < particles.length; i++) {
+            const p = particles[i];
+            p.y += p.vy;
+            p.x += p.vx + Math.sin(p.phase + p.y * 0.012) * (0.08 + p.depth * 0.14);
+
+            if (mouse.active) {
+              const dx = mouse.x - p.x;
+              const dy = mouse.y - p.y;
+              const dist = Math.hypot(dx, dy);
+              const radius = 320;
+              if (dist > 4 && dist < radius) {
+                const pull = (1 - dist / radius) * (0.014 + p.depth * 0.026);
+                p.x += dx * pull;
+                p.y += dy * pull;
+              }
+            }
+
+            const twinkle = 0.62 + 0.38 * Math.sin(p.phase + now);
+            const a = p.alpha * twinkle;
+
+            if (p.y < -16) {
+              particles[i] = createParticle(false);
+            }
+
+            if (p.depth > 0.68) {
+              const halo = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 3.2);
+              halo.addColorStop(0, `rgba(255, 239, 215, ${(a * 0.9).toFixed(3)})`);
+              halo.addColorStop(0.4, `rgba(233, 193, 118, ${(a * 0.35).toFixed(3)})`);
+              halo.addColorStop(1, 'rgba(233, 193, 118, 0)');
+              ctx.beginPath();
+              ctx.arc(p.x, p.y, p.r * 3.2, 0, Math.PI * 2);
+              ctx.fillStyle = halo;
+              ctx.fill();
+            } else {
+              ctx.beginPath();
+              ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+              ctx.fillStyle = `rgba(233, 193, 118, ${a.toFixed(3)})`;
+              ctx.fill();
+            }
+          }
+
+          // Dissolving photo gold particles
+          for (let j = dissolveParticles.length - 1; j >= 0; j--) {
+            const dp = dissolveParticles[j];
+            dp.life += 1;
+            if (dp.life >= dp.maxLife) {
+              dissolveParticles.splice(j, 1);
+              continue;
+            }
+            const progress = dp.life / dp.maxLife;
+            dp.vx *= 0.985;
+            dp.vy -= 0.018; // gentle upward gold-leaf lift
+            dp.x += dp.vx + Math.sin(dp.phase + dp.life * 0.14) * 0.45;
+            dp.y += dp.vy;
+
+            const alpha = (1 - Math.pow(progress, 1.4)) * 0.95;
+            if (dp.glow) {
+              const halo = ctx.createRadialGradient(dp.x, dp.y, 0, dp.x, dp.y, dp.r * 3.0);
+              halo.addColorStop(0, `rgba(255, 239, 215, ${alpha.toFixed(3)})`);
+              halo.addColorStop(0.45, `rgba(233, 193, 118, ${(alpha * 0.55).toFixed(3)})`);
+              halo.addColorStop(1, 'rgba(233, 193, 118, 0)');
+              ctx.beginPath();
+              ctx.arc(dp.x, dp.y, dp.r * 3.0, 0, Math.PI * 2);
+              ctx.fillStyle = halo;
+              ctx.fill();
+            } else {
+              ctx.beginPath();
+              ctx.arc(dp.x, dp.y, dp.r * (1 - progress * 0.35), 0, Math.PI * 2);
+              ctx.fillStyle = `rgba(233, 193, 118, ${alpha.toFixed(3)})`;
+              ctx.fill();
+            }
+          }
+
+          requestAnimationFrame(drawParticles);
+        }
+
+        window.addEventListener('resize', resize);
+        initParticles();
+        const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!prefersReduced) {
+          requestAnimationFrame(drawParticles);
+        } else {
+          drawParticles();
+        }
+      }
+
+      // 3. Journey Stops (Insert your photo path/URL in `image` for each stop)
+      const checkpoints = [
+        {
+          index: "01 · The First Spark",
+          title: "01. The First Spark.",
+          body: "My first programs moved off the screen. With block code, a micro:bit and LEGO robots, I could watch a set of instructions turn into motion.",
+          tags: "Block Code · Microbit · LEGO robotics",
+          image: "",
+          imageAlt: "The First Spark"
+        },
+        {
+          index: "02 · Systems & Pipelines",
+          title: "02. Connecting the Machinery.",
+          body: "Moved from standalone scripts to resilient multi-step pipelines—connecting APIs, webhooks, and structured state so workflows recover gracefully under real load.",
+          tags: "APIs · Webhooks · Workflow Architecture",
+          image: "",
+          imageAlt: "Connecting the Machinery"
+        },
+        {
+          index: "03 · The AI Threshold",
+          title: "03. Teaching Workflows to Reason.",
+          body: "Combined deterministic orchestration with LLM reasoning—designing AI automations that interpret messy human intent and return clean, verifiable action.",
+          tags: "LLM Agents · Structured Output · Evaluation",
+          image: "",
+          imageAlt: "Teaching Workflows to Reason"
+        }
+      ];
+
+      let isTransitioning = false;
+
+      const stage = document.getElementById('checkpoint-stage');
+      const cpIndex = document.getElementById('cp-index');
+      const cpTitle = document.getElementById('cp-title');
+      const cpBody = document.getElementById('cp-body');
+      const cpTags = document.getElementById('cp-tags');
+      const cpImage = document.getElementById('cp-image');
+      const cpImagePlaceholder = document.getElementById('cp-image-placeholder');
+      const cpPhotoLabel = document.getElementById('cp-photo-label');
+      const cpPhotoFrame = document.getElementById('cp-photo-frame');
+      const nextBtn = document.getElementById('next-cp-btn');
+      const nextLabel = document.getElementById('next-cp-label');
+      const prevBtn = document.getElementById('prev-cp-btn');
+      const tabs = document.querySelectorAll('.checkpoint-tab');
+
+      function updateUI(idx) {
+        const data = checkpoints[idx];
+        if (cpIndex) cpIndex.textContent = data.index;
+        cpTitle.textContent = data.title;
+        cpBody.textContent = data.body;
+        cpTags.textContent = data.tags;
+
+        if (cpImage && cpImagePlaceholder) {
+          if (data.image && data.image.trim() !== '') {
+            cpImage.src = data.image;
+            cpImage.alt = data.imageAlt || data.title;
+            cpImage.classList.remove('hidden');
+            cpImagePlaceholder.classList.add('hidden');
+          } else {
+            cpImage.removeAttribute('src');
+            cpImage.alt = '';
+            cpImage.classList.add('hidden');
+            cpImagePlaceholder.classList.remove('hidden');
+            if (cpPhotoLabel) {
+              const num = String(idx + 1).padStart(2, '0');
+              cpPhotoLabel.textContent = data.index;
+              cpImagePlaceholder.firstElementChild.textContent = ["smart_toy","account_tree","neurology"][idx];
+            }
+          }
+        }
+
+        prevBtn.disabled = idx === 0;
+        nextLabel.textContent = idx === checkpoints.length - 1 ? 'Continue to Chapter II' : 'Travel to Next Stop';
+
+        tabs.forEach(function (tab, i) {
+          const active = i === idx;
+          tab.setAttribute('aria-selected', String(active));
+          tab.classList.toggle('text-primary', active);
+          tab.classList.toggle('text-on-surface-variant', !active);
+          const diamond = tab.querySelector('span');
+          if (diamond) {
+            diamond.classList.toggle('bg-primary', active);
+            diamond.classList.toggle('border-primary', active);
+            diamond.classList.toggle('bg-surface', !active);
+            diamond.classList.toggle('border-outline', !active);
+          }
+        });
+      }
+
+      updateUI(0);
+      function travelTo(targetIdx) {
+        if (isTransitioning || targetIdx === currentIdx || targetIdx < 0 || targetIdx >= checkpoints.length) return;
+        isTransitioning = true;
+
+        // Dissolve current photo into gold particles
+        if (cpPhotoFrame) {
+          if (spawnGoldDissolve) spawnGoldDissolve(cpPhotoFrame);
+          cpPhotoFrame.classList.add('is-dissolving');
+        }
+
+        // Surge road speed forward/backward so surroundings zoom past
+        targetSpeed = targetIdx > currentIdx ? 0.045 : -0.032;
+        stage.classList.add('is-zooming-out');
+
+        setTimeout(function () {
+          currentIdx = targetIdx;
+          updateUI(currentIdx);
+          if (cpPhotoFrame) cpPhotoFrame.classList.remove('is-dissolving');
+          stage.classList.remove('is-zooming-out');
+          stage.classList.add('is-entering');
+
+          requestAnimationFrame(function () {
+            requestAnimationFrame(function () {
+              stage.classList.remove('is-entering');
+            });
+          });
+
+          // Ease road speed back to a complete stop at the new stop
+          setTimeout(function () {
+            targetSpeed = 0;
+            isTransitioning = false;
+          }, 420);
+        }, 420);
+      }
+
+      if (nextBtn) {
+        nextBtn.addEventListener('click', function () {
+          if (isTransitioning) return;
+          if (currentIdx < checkpoints.length - 1) {
+            travelTo(currentIdx + 1);
+          } else {
+            window.addEventListener('pageshow', e => { if (e.persisted) location.reload(); }, {once:true});
+            isTransitioning = true;
+            if (cpPhotoFrame) {
+              if (spawnGoldDissolve) spawnGoldDissolve(cpPhotoFrame);
+              cpPhotoFrame.classList.add('is-dissolving');
+            }
+            targetSpeed = 0.055;
+            stage.classList.add('is-zooming-out');
+            setTimeout(function () {
+              window.location.href = 'climb.html';
+            }, 520);
+          }
+        });
+      }
+
+      if (prevBtn) {
+        prevBtn.addEventListener('click', function () {
+          if (currentIdx > 0) {
+            travelTo(currentIdx - 1);
+          }
+        });
+      }
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          const idx = parseInt(tab.getAttribute('data-checkpoint-tab'), 10);
+          travelTo(idx);
+        });
+      });
+    })();
+  </script>
+
+
+
+</body></html>

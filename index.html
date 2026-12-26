@@ -1,0 +1,636 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Open Sesame — Pristine Sitaula</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ac1b043b41c53b83===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#E9C176',
+        'on-primary': '#261900',
+        'primary-container': '#C5A059',
+        'on-primary-container': '#261900',
+        'secondary': '#D9C4A0',
+        'on-secondary': '#3C2E15',
+        'secondary-container': '#534529',
+        'on-secondary-container': '#F6E0BA',
+        'tertiary': '#B0C6F9',
+        'on-tertiary': '#173059',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'background': '#090E1C',
+        'on-background': '#F4EFE6',
+        'surface': '#0E1321',
+        'surface-dim': '#090E1C',
+        'surface-bright': '#252A39',
+        'surface-container-lowest': '#090E1C',
+        'surface-container-low': '#161B2A',
+        'surface-container': '#1A1F2E',
+        'surface-container-high': '#252A39',
+        'surface-container-highest': '#303444',
+        'on-surface': '#F4EFE6',
+        'on-surface-variant': '#D1C5B4',
+        'outline': '#9A8F80',
+        'outline-variant': '#4E4639',
+        'ivory': '#F4EFE6',
+        'antique-gold': '#C5A059',
+        'midnight-deep': '#090E1C',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '72px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.8px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '220ms',
+        'threshold-glow': '600ms',
+        'door-open': '1200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'threshold-glow': '0ms',
+        'door-open': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'threshold-glow': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'door-open': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;family=Raleway:wght@300;400;500;600&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Atmospheric environment & doorway lighting (purely optical, zero generic gradients) */
+    .chamber-atmosphere {
+      background: radial-gradient(circle at 50% 44%, rgba(233, 193, 118, 0.11) 0%, rgba(197, 160, 89, 0.04) 28%, rgba(14, 19, 33, 0.92) 58%, #090E1C 85%);
+    }
+
+    .door-arch-halo {
+      background: radial-gradient(ellipse at 50% 52%, rgba(233, 193, 118, 0.38) 0%, rgba(197, 160, 89, 0.14) 42%, transparent 72%);
+      filter: blur(28px);
+      transition: opacity 700ms cubic-bezier(0.16, 1, 0.3, 1), transform 900ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .door-floor-spill {
+      background: radial-gradient(ellipse at 50% 0%, rgba(233, 193, 118, 0.32) 0%, rgba(197, 160, 89, 0.10) 45%, transparent 75%);
+      transition: opacity 700ms cubic-bezier(0.16, 1, 0.3, 1), transform 900ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .door-seam-glow {
+      background: linear-gradient(180deg, rgba(255, 239, 215, 0.15) 0%, rgba(233, 193, 118, 0.95) 35%, rgba(255, 239, 215, 1) 60%, rgba(233, 193, 118, 0.85) 100%);
+      box-shadow: 0 0 18px 3px rgba(233, 193, 118, 0.55), 0 0 42px 8px rgba(197, 160, 89, 0.28);
+      transition: opacity 500ms ease, box-shadow 600ms ease;
+    }
+
+    .door-edge-glow-left {
+      box-shadow: -3px 0 16px 1px rgba(233, 193, 118, 0.35);
+    }
+
+    .door-edge-glow-right {
+      box-shadow: 3px 0 16px 1px rgba(233, 193, 118, 0.35);
+    }
+
+    /* 3D Doorway Stage prepared for animated opening transition */
+    .door-stage {
+      perspective: 1800px;
+      transform-style: preserve-3d;
+    }
+
+    .door-leaf {
+      transform-style: preserve-3d;
+      transition: transform 1200ms cubic-bezier(0.22, 1, 0.36, 1), filter 600ms ease;
+      will-change: transform;
+    }
+
+    .door-leaf-left {
+      transform-origin: left center;
+    }
+
+    .door-leaf-right {
+      transform-origin: right center;
+    }
+
+    /* Hover anticipation: subtle crack of light widens */
+    .door-stage:hover .door-leaf-left {
+      transform: rotateY(-5deg);
+    }
+    .door-stage:hover .door-leaf-right {
+      transform: rotateY(5deg);
+    }
+    .door-stage:hover .door-arch-halo {
+      opacity: 1;
+      transform: scale(1.04);
+    }
+
+    /* Opened state */
+    .door-stage.is-open .door-leaf-left {
+      transform: rotateY(-68deg);
+    }
+    .door-stage.is-open .door-leaf-right {
+      transform: rotateY(68deg);
+    }
+    .door-stage.is-open .door-arch-halo {
+      opacity: 1;
+      transform: scale(1.18);
+    }
+    .door-stage.is-open .door-floor-spill {
+      opacity: 1;
+      transform: scaleX(1.35) scaleY(1.15);
+    }
+    .door-stage.is-open .door-seam-glow {
+      opacity: 0;
+    }
+
+    .sanctuary-light {
+      background: radial-gradient(ellipse at 50% 45%, #FFEFD7 0%, #E9C176 32%, rgba(197, 160, 89, 0.45) 62%, #0E1321 100%);
+      opacity: 0.25;
+      transition: opacity 900ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .door-stage.is-open .sanctuary-light {
+      opacity: 0.92;
+    }
+
+    .chapter-link {
+      position: relative;
+    }
+    .chapter-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 100%;
+      height: 1px;
+      background-color: #E9C176;
+      transform: scaleX(0);
+      transform-origin: right center;
+      transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .chapter-link:hover::after,
+    .chapter-link[aria-current="true"]::after {
+      transform: scaleX(1);
+      transform-origin: left center;
+    }
+  </style>
+<style>
+    #horizons-map-panel {overflow-y:auto; align-items:safe center; min-height:0}
+    #horizons-map-panel > div {flex-shrink:0}
+    @media(max-width:760px){
+      body header {flex-direction:column; gap:12px; padding:16px 8px}
+      header nav[aria-label] {gap:12px; text-align:center}
+      header nav a.chapter-link {font-size:11px; line-height:1.35; letter-spacing:0}
+      body main, body .story-section, body footer {padding-inline:16px}
+      body footer {gap:8px; flex-wrap:wrap; justify-content:center}
+      body .door-stage {max-width:88vw}
+      body .story-section {padding-top:120px; padding-bottom:160px}
+      .story-section .cp-photo-frame {height:110px}
+      #horizons-map-panel {padding:8px}
+    }
+    @media(prefers-reduced-motion:reduce){*{transition-duration:0s!important; animation:none!important; scroll-behavior:auto!important}}
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary overflow-x-hidden">
+
+  <!-- Full-screen immersive stage -->
+  <div class="relative min-h-screen w-full flex flex-col justify-between chamber-atmosphere overflow-hidden">
+
+    <!-- Floating Golden Dust Particles Canvas -->
+    <canvas id="particle-canvas" class="pointer-events-none fixed inset-0 w-full h-full z-10" aria-hidden="true" width="1600" height="1280"></canvas>
+
+    <!-- Multi-Layered Architectural Sanctuary Backdrop (Depth & Perspective) -->
+    <div class="pointer-events-none absolute inset-0 z-0 overflow-hidden" aria-hidden="true">
+      <svg class="w-full h-full object-cover" viewBox="0 0 1440 1024" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <!-- Deep chamber wall & floor gradients -->
+          <radialGradient id="chamberDepth" cx="50%" cy="42%" r="62%">
+            <stop offset="0%" stop-color="#1A2238" stop-opacity="0.9"></stop>
+            <stop offset="45%" stop-color="#0E1321" stop-opacity="0.95"></stop>
+            <stop offset="100%" stop-color="#060913" stop-opacity="1"></stop>
+          </radialGradient>
+          <linearGradient id="floorGlow" x1="720" y1="540" x2="720" y2="1024" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#E9C176" stop-opacity="0.16"></stop>
+            <stop offset="35%" stop-color="#C5A059" stop-opacity="0.06"></stop>
+            <stop offset="100%" stop-color="#060913" stop-opacity="0"></stop>
+          </linearGradient>
+          <linearGradient id="lightShaftCenter" x1="720" y1="160" x2="720" y2="960" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#E9C176" stop-opacity="0.12"></stop>
+            <stop offset="55%" stop-color="#C5A059" stop-opacity="0.04"></stop>
+            <stop offset="100%" stop-color="#090E1C" stop-opacity="0"></stop>
+          </linearGradient>
+          <linearGradient id="ribHighlight" x1="720" y1="80" x2="720" y2="760" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#E9C176" stop-opacity="0.28"></stop>
+            <stop offset="60%" stop-color="#C5A059" stop-opacity="0.08"></stop>
+            <stop offset="100%" stop-color="#090E1C" stop-opacity="0"></stop>
+          </linearGradient>
+        </defs>
+
+        <!-- Base Chamber Depth -->
+        <rect width="1440" height="1024" fill="url(#chamberDepth)"></rect>
+
+        <!-- Volumetric Golden Light Cone from Doorway -->
+        <polygon points="620,240 820,240 1120,1024 320,1024" fill="url(#lightShaftCenter)"></polygon>
+        <polygon points="680,180 760,180 940,1024 500,1024" fill="url(#lightShaftCenter)" opacity="0.65"></polygon>
+
+        <!-- Perspective Stone Floor Plane -->
+        <path d="M 0 1024 L 460 585 L 980 585 L 1440 1024 Z" fill="#080C17" opacity="0.88"></path>
+        <path d="M 460 585 L 980 585 L 1220 1024 L 220 1024 Z" fill="url(#floorGlow)"></path>
+
+        <!-- Perspective Floor Slab Lines -->
+        <g stroke="#C5A059" stroke-opacity="0.09" stroke-width="1">
+          <line x1="720" y1="585" x2="720" y2="1024"></line>
+          <line x1="635" y1="585" x2="430" y2="1024"></line>
+          <line x1="805" y1="585" x2="1010" y2="1024"></line>
+          <line x1="550" y1="585" x2="140" y2="1024"></line>
+          <line x1="890" y1="585" x2="1300" y2="1024"></line>
+          <!-- Horizontal Perspective Steps -->
+          <line x1="420" y1="620" x2="1020" y2="620" stroke-opacity="0.14"></line>
+          <line x1="350" y1="670" x2="1090" y2="670" stroke-opacity="0.11"></line>
+          <line x1="250" y1="740" x2="1190" y2="740" stroke-opacity="0.08"></line>
+          <line x1="120" y1="840" x2="1320" y2="840" stroke-opacity="0.06"></line>
+        </g>
+
+        <!-- Receding Architectural Colonnade Rib 1 (Farthest / Inner) -->
+        <path d="M 455 605 L 455 250 C 455 105 574 28 720 28 C 866 28 985 105 985 250 L 985 605" stroke="url(#ribHighlight)" stroke-width="1.5"></path>
+        <path d="M 435 615 L 435 245 C 435 90 562 8 720 8 C 878 8 1005 90 1005 245 L 1005 615" stroke="#1F273F" stroke-width="18" stroke-opacity="0.65"></path>
+
+        <!-- Receding Architectural Colonnade Rib 2 (Midground) -->
+        <path d="M 305 710 L 305 210 C 305 30 490 -40 720 -40 C 950 -40 1135 30 1135 210 L 1135 710" stroke="url(#ribHighlight)" stroke-width="1.5" opacity="0.75"></path>
+        <path d="M 275 730 L 275 205 C 275 15 474 -65 720 -65 C 966 -65 1165 15 1165 205 L 1165 730" stroke="#13192B" stroke-width="28" stroke-opacity="0.75"></path>
+
+        <!-- Receding Architectural Colonnade Rib 3 (Foreground Framing) -->
+        <path d="M 125 875 L 125 140 C 125 -50 390 -140 720 -140 C 1050 -140 1315 -50 1315 140 L 1315 875" stroke="#C5A059" stroke-opacity="0.14" stroke-width="1.5"></path>
+        <path d="M 90 910 L 90 130 C 90 -70 370 -170 720 -170 C 1070 -170 1350 -70 1350 130 L 1350 910" stroke="#090D19" stroke-width="44" stroke-opacity="0.85"></path>
+
+        <!-- Flanking Recessed Wall Alcoves (Subtle Peripheral Architecture) -->
+        <path d="M 195 595 L 195 360 C 195 295 245 255 280 255 L 280 595" stroke="#C5A059" stroke-opacity="0.11" stroke-width="1"></path>
+        <path d="M 1245 595 L 1245 360 C 1245 295 1195 255 1160 255 L 1160 595" stroke="#C5A059" stroke-opacity="0.11" stroke-width="1"></path>
+
+        <!-- Outer Edge Atmospheric Vignette -->
+        <rect width="1440" height="1024" fill="url(#chamberDepth)" opacity="0.35"></rect>
+      </svg>
+    </div>
+
+    <!-- Top Understated Navigation -->
+    <header class="relative z-30 w-full px-page-margin pt-gutter-xl pb-gutter-md flex items-center justify-between">
+      <div class="flex items-center gap-gutter-md">
+        <span class="inline-block w-2 h-2 rounded-full bg-primary" aria-hidden="true"></span>
+        <div class="flex flex-col">
+          <span class="font-label text-label-md text-on-surface uppercase tracking-widest" data-design-text-token="label-md">Pristine Sitaula</span>
+          
+        </div>
+      </div>
+
+      <nav aria-label="Story Chapters" class="flex items-center gap-gutter-xl">
+        <a href="road.html" data-chapter="been" class="chapter-link font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change uppercase tracking-widest">
+          <span data-design-text-token="label-md">Where I&#39;ve Been</span>
+        </a>
+        <a href="climb.html" data-chapter="go" class="chapter-link font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change uppercase tracking-widest">
+          <span data-design-text-token="label-md">Where I Could Go</span>
+        </a>
+        <a href="summit.html" data-chapter="build" class="chapter-link font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change uppercase tracking-widest">
+          <span data-design-text-token="label-md">What We Can Build</span>
+        </a>
+      </nav>
+    </header>
+
+    <!-- Centerpiece: Monumental Ornate Arched Doorway -->
+    <main class="relative z-20 flex-1 flex flex-col items-center justify-center px-page-margin pb-gutter-xl pt-gutter-sm">
+
+      <!-- Doorway + Editorial Lockup Composition -->
+      <div class="relative w-full max-w-4xl flex flex-col items-center">
+
+        <!-- Interactive 3D Doorway Stage -->
+        <div id="door-stage" class="door-stage relative w-[340px] sm:w-[380px] md:w-[410px] h-[470px] sm:h-[510px] flex items-end justify-center cursor-pointer select-none" role="button" tabindex="0" aria-label="Open the ornate doorway" aria-expanded="false">
+
+          <!-- Ambient Golden Halo Behind Arch -->
+          <div class="door-arch-halo pointer-events-none absolute -inset-12 rounded-t-full opacity-75" aria-hidden="true"></div>
+
+          <!-- Outer Carved Stone & Gilded Arch Frame (SVG) -->
+          <svg class="pointer-events-none absolute inset-0 w-full h-full z-20 drop-shadow-2xl" viewBox="0 0 410 510" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="goldFrame" x1="205" y1="0" x2="205" y2="510" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#E9C176"></stop>
+                <stop offset="45%" stop-color="#C5A059"></stop>
+                <stop offset="100%" stop-color="#775A19"></stop>
+              </linearGradient>
+              <linearGradient id="stoneArch" x1="205" y1="0" x2="205" y2="510" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#1E2538"></stop>
+                <stop offset="50%" stop-color="#131826"></stop>
+                <stop offset="100%" stop-color="#090E1C"></stop>
+              </linearGradient>
+            </defs>
+
+            <!-- Outer Arch Silhouette -->
+            <path d="M 18 510 L 18 205 C 18 92 102 12 205 12 C 308 12 392 92 392 205 L 392 510 L 364 510 L 364 208 C 364 108 293 40 205 40 C 117 40 46 108 46 208 L 46 510 Z" fill="url(#stoneArch)" stroke="url(#goldFrame)" stroke-width="1.5"></path>
+
+            <!-- Recessed Inner Arch Molding -->
+            <path d="M 36 510 L 36 207 C 36 102 112 28 205 28 C 298 28 374 102 374 207 L 374 510" stroke="#C5A059" stroke-opacity="0.45" stroke-width="1"></path>
+            <path d="M 46 510 L 46 208 C 46 108 117 40 205 40 C 293 40 364 108 364 208 L 364 510" stroke="#E9C176" stroke-opacity="0.7" stroke-width="1.2"></path>
+
+            <!-- Keystone Crest at Apex -->
+            <g transform="translate(205, 26)">
+              <polygon points="0,-18 14,0 0,18 -14,0" fill="#161B2A" stroke="#E9C176" stroke-width="1.4"></polygon>
+              <circle cx="0" cy="0" r="4" fill="#E9C176"></circle>
+              <line x1="-26" y1="0" x2="-16" y2="0" stroke="#C5A059" stroke-width="1"></line>
+              <line x1="16" y1="0" x2="26" y2="0" stroke="#C5A059" stroke-width="1"></line>
+            </g>
+
+            <!-- Left & Right Pilaster Fluting -->
+            <line x1="27" y1="220" x2="27" y2="500" stroke="#C5A059" stroke-opacity="0.3" stroke-width="1"></line>
+            <line x1="383" y1="220" x2="383" y2="500" stroke="#C5A059" stroke-opacity="0.3" stroke-width="1"></line>
+
+            <!-- Base Plinths -->
+            <rect x="10" y="492" width="42" height="18" fill="#161B2A" stroke="#C5A059" stroke-width="1.2"></rect>
+            <rect x="358" y="492" width="42" height="18" fill="#161B2A" stroke="#C5A059" stroke-width="1.2"></rect>
+          </svg>
+
+          <!-- Inner Portal Aperture (Clips the 3D Door Leaves & Reveals Sanctuary Light) -->
+          <div class="relative z-10 w-[316px] h-[468px] rounded-t-full overflow-hidden flex items-stretch justify-center bg-midnight-deep">
+
+            <!-- Radiant Sanctuary Behind the Doors -->
+            <div class="sanctuary-light absolute inset-0 flex flex-col items-center justify-center px-gutter-lg text-center" aria-hidden="true">
+              <span class="font-label text-label-sm text-on-primary uppercase tracking-widest mb-gutter-xs opacity-80">Threshold</span>
+              <p class="font-headline text-headline-md text-on-primary leading-snug">Chapter I awaits</p>
+            </div>
+
+            <!-- Left Door Leaf -->
+            <div class="door-leaf door-leaf-left door-edge-glow-left relative w-1/2 h-full bg-surface-container-low border-r border-primary/40 overflow-hidden">
+              <svg class="w-full h-full" viewBox="0 0 158 468" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <!-- Midnight Wood & Bronze Paneling -->
+                <rect x="0" y="0" width="158" height="468" fill="#111626"></rect>
+                <!-- Upper Arch Inlay -->
+                <path d="M 18 185 L 18 125 C 18 68 78 24 146 18 L 146 185 Z" fill="#0E1321" stroke="#C5A059" stroke-opacity="0.55" stroke-width="1.2"></path>
+                <path d="M 28 175 L 28 128 C 28 78 78 40 136 34 L 136 175 Z" stroke="#E9C176" stroke-opacity="0.3" stroke-width="0.8"></path>
+                <!-- Celestial Rosette Half -->
+                <path d="M 146 72 A 42 42 0 0 0 104 114 A 42 42 0 0 0 146 156" stroke="#E9C176" stroke-opacity="0.65" stroke-width="1.2"></path>
+                <path d="M 146 90 A 24 24 0 0 0 122 114 A 24 24 0 0 0 146 138" stroke="#C5A059" stroke-opacity="0.45" stroke-width="1"></path>
+                <!-- Middle Filigree Panel -->
+                <rect x="18" y="205" width="128" height="120" fill="#0E1321" stroke="#C5A059" stroke-opacity="0.55" stroke-width="1.2"></rect>
+                <rect x="28" y="215" width="108" height="100" stroke="#E9C176" stroke-opacity="0.28" stroke-width="0.8"></rect>
+                <line x1="82" y1="215" x2="82" y2="315" stroke="#C5A059" stroke-opacity="0.25" stroke-width="0.8"></line>
+                <circle cx="82" cy="265" r="14" stroke="#E9C176" stroke-opacity="0.45" stroke-width="1"></circle>
+                <!-- Lower Base Panel -->
+                <rect x="18" y="345" width="128" height="105" fill="#0E1321" stroke="#C5A059" stroke-opacity="0.55" stroke-width="1.2"></rect>
+                <rect x="28" y="355" width="108" height="85" stroke="#E9C176" stroke-opacity="0.25" stroke-width="0.8"></rect>
+                <!-- Brass Door Ring Handle -->
+                <circle cx="132" cy="265" r="7" fill="#161B2A" stroke="#E9C176" stroke-width="1.6"></circle>
+                <circle cx="132" cy="265" r="2.5" fill="#E9C176"></circle>
+              </svg>
+            </div>
+
+            <!-- Right Door Leaf -->
+            <div class="door-leaf door-leaf-right door-edge-glow-right relative w-1/2 h-full bg-surface-container-low border-l border-primary/40 overflow-hidden">
+              <svg class="w-full h-full" viewBox="0 0 158 468" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <!-- Midnight Wood & Bronze Paneling -->
+                <rect x="0" y="0" width="158" height="468" fill="#111626"></rect>
+                <!-- Upper Arch Inlay -->
+                <path d="M 12 185 L 12 18 C 80 24 140 68 140 125 L 140 185 Z" fill="#0E1321" stroke="#C5A059" stroke-opacity="0.55" stroke-width="1.2"></path>
+                <path d="M 22 175 L 22 34 C 80 40 130 78 130 128 L 130 175 Z" stroke="#E9C176" stroke-opacity="0.3" stroke-width="0.8"></path>
+                <!-- Celestial Rosette Half -->
+                <path d="M 12 72 A 42 42 0 0 1 54 114 A 42 42 0 0 1 12 156" stroke="#E9C176" stroke-opacity="0.65" stroke-width="1.2"></path>
+                <path d="M 12 90 A 24 24 0 0 1 36 114 A 24 24 0 0 1 12 138" stroke="#C5A059" stroke-opacity="0.45" stroke-width="1"></path>
+                <!-- Middle Filigree Panel -->
+                <rect x="12" y="205" width="128" height="120" fill="#0E1321" stroke="#C5A059" stroke-opacity="0.55" stroke-width="1.2"></rect>
+                <rect x="22" y="215" width="108" height="100" stroke="#E9C176" stroke-opacity="0.28" stroke-width="0.8"></rect>
+                <line x1="76" y1="215" x2="76" y2="315" stroke="#C5A059" stroke-opacity="0.25" stroke-width="0.8"></line>
+                <circle cx="76" cy="265" r="14" stroke="#E9C176" stroke-opacity="0.45" stroke-width="1"></circle>
+                <!-- Lower Base Panel -->
+                <rect x="12" y="345" width="128" height="105" fill="#0E1321" stroke="#C5A059" stroke-opacity="0.55" stroke-width="1.2"></rect>
+                <rect x="22" y="355" width="108" height="85" stroke="#E9C176" stroke-opacity="0.25" stroke-width="0.8"></rect>
+                <!-- Brass Door Ring Handle -->
+                <circle cx="26" cy="265" r="7" fill="#161B2A" stroke="#E9C176" stroke-width="1.6"></circle>
+                <circle cx="26" cy="265" r="2.5" fill="#E9C176"></circle>
+              </svg>
+            </div>
+
+            <!-- Central Golden Light Seam Escaping Between the Doors -->
+            <div class="door-seam-glow pointer-events-none absolute top-4 bottom-0 left-1/2 -translate-x-1/2 w-0.5 z-20" aria-hidden="true"></div>
+
+          </div>
+
+          <!-- Threshold Light Spill onto the Floor -->
+          <div class="door-floor-spill pointer-events-none absolute -bottom-10 left-1/2 -translate-x-1/2 w-[420px] h-16 z-0 opacity-80" aria-hidden="true"></div>
+        </div>
+
+        <!-- Editorial Title & Threshold CTA -->
+        <div class="relative z-30 -mt-gutter-md flex flex-col items-center text-center gap-gutter-md max-w-2xl">
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance tracking-tight">Open Sesame</h1>
+
+          <!-- COMPONENT: typography-body -->
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty max-w-prose">Every opportunity opens a door. Here&#39;s the journey that brought me to this one.</p>
+
+          <div class="pt-gutter-sm flex flex-col items-center gap-gutter-sm">
+            <!-- COMPONENT: button-primary -->
+            <button id="open-door-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center px-gutter-xl py-gutter-md bg-surface-container-low border border-primary-container text-primary rounded-sm uppercase tracking-widest transition-colors duration-state-change ease-state-change hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary disabled:opacity-40 disabled:pointer-events-none">
+              <span id="open-door-label" class="font-label text-label-lg" data-design-text-token="label-lg">Open the door</span>
+            </button>
+
+            <!-- Subtle Chapter Status Line (Updates when a chapter link is selected) -->
+            
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      // 1. Subtle Floating Golden Dust Particles
+      const canvas = document.getElementById('particle-canvas');
+      if (canvas) {
+        const ctx = canvas.getContext('2d');
+        let width = 0;
+        let height = 0;
+        let particles = [];
+        const PARTICLE_COUNT = 72;
+
+        function resize() {
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          width = window.innerWidth;
+          height = window.innerHeight;
+          canvas.width = width * dpr;
+          canvas.height = height * dpr;
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        function createParticle(randomY) {
+          const depth = Math.random(); // 0 = far, 1 = near
+          const spread = depth > 0.65 ? 0.92 : 0.62;
+          const centerBias = (Math.random() + Math.random()) / 2;
+          return {
+            x: width * ((1 - spread) / 2 + centerBias * spread),
+            y: randomY ? Math.random() * height : height + 16,
+            r: 0.6 + depth * 2.4,
+            vy: -(0.10 + depth * 0.38),
+            vx: (Math.random() - 0.5) * (0.10 + depth * 0.22),
+            alpha: 0.12 + depth * 0.42,
+            depth: depth,
+            phase: Math.random() * Math.PI * 2
+          };
+        }
+
+        function initParticles() {
+          resize();
+          particles = Array.from({ length: PARTICLE_COUNT }, () => createParticle(true));
+        }
+
+        const mouse = { x: 0, y: 0, active: false };
+
+        window.addEventListener('mousemove', function (e) {
+          mouse.x = e.clientX;
+          mouse.y = e.clientY;
+          mouse.active = true;
+        });
+
+        window.addEventListener('mouseleave', function () {
+          mouse.active = false;
+        });
+
+        function draw() {
+          ctx.clearRect(0, 0, width, height);
+          const now = Date.now() * 0.0014;
+          for (let i = 0; i < particles.length; i++) {
+            const p = particles[i];
+            p.y += p.vy;
+            p.x += p.vx + Math.sin(p.phase + p.y * 0.012) * (0.08 + p.depth * 0.16);
+
+            if (mouse.active) {
+              const dx = mouse.x - p.x;
+              const dy = mouse.y - p.y;
+              const dist = Math.hypot(dx, dy);
+              const radius = 320;
+              if (dist > 4 && dist < radius) {
+                const pull = (1 - dist / radius) * (0.014 + p.depth * 0.026);
+                p.x += dx * pull;
+                p.y += dy * pull;
+              }
+            }
+
+            const twinkle = 0.62 + 0.38 * Math.sin(p.phase + now);
+            const a = p.alpha * twinkle;
+
+            if (p.y < -16) {
+              particles[i] = createParticle(false);
+            }
+
+            if (p.depth > 0.68) {
+              const halo = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 3.2);
+              halo.addColorStop(0, `rgba(255, 239, 215, ${(a * 0.9).toFixed(3)})`);
+              halo.addColorStop(0.4, `rgba(233, 193, 118, ${(a * 0.35).toFixed(3)})`);
+              halo.addColorStop(1, 'rgba(233, 193, 118, 0)');
+              ctx.beginPath();
+              ctx.arc(p.x, p.y, p.r * 3.2, 0, Math.PI * 2);
+              ctx.fillStyle = halo;
+              ctx.fill();
+            } else {
+              ctx.beginPath();
+              ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+              ctx.fillStyle = `rgba(233, 193, 118, ${a.toFixed(3)})`;
+              ctx.fill();
+            }
+          }
+          requestAnimationFrame(draw);
+        }
+
+        window.addEventListener('resize', resize);
+        initParticles();
+        const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!prefersReduced) {
+          requestAnimationFrame(draw);
+        } else {
+          draw();
+        }
+      }
+
+      // 2. Interactive Doorway Opening Transition Preview & Chapter Selection
+      const doorStage = document.getElementById('door-stage');
+      const openBtn = document.getElementById('open-door-btn');
+      const openLabel = document.getElementById('open-door-label');
+      function toggleDoor() {
+        if (doorStage.classList.contains('is-open')) return;
+        doorStage.classList.add('is-open');
+        doorStage.setAttribute('aria-expanded', 'true');
+        openLabel.textContent = 'Entering…';
+        setTimeout(() => location.assign('road.html'), matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 1050);
+      }
+      window.addEventListener('pageshow', () => {
+        doorStage.classList.remove('is-open');
+        doorStage.setAttribute('aria-expanded', 'false');
+        openLabel.textContent = 'Open the door';
+      });
+
+      if (openBtn && doorStage) {
+        openBtn.addEventListener('click', toggleDoor);
+        doorStage.addEventListener('click', toggleDoor);
+        doorStage.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            toggleDoor();
+          }
+        });
+      }
+
+          })();
+  </script>
+
+
+
+</body></html>
