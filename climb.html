@@ -1,189 +1,1137 @@
-<!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Where I Could Go · Pristine Sitaula</title>
-<link rel="stylesheet" href="alpine.css">
-</head><body>
-<header><a href="index.html">Pristine Sitaula</a>
-<nav><a href="road.html">Where I've Been</a><a aria-current="page" href="climb.html">Where I Could Go</a><a href="summit.html">What We Can Build</a></nav></header>
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chapter II: Where I Could Go — Open Sesame</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ac1b043b41c53b83===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#E9C176',
+        'on-primary': '#261900',
+        'primary-container': '#C5A059',
+        'on-primary-container': '#261900',
+        'secondary': '#D9C4A0',
+        'on-secondary': '#3C2E15',
+        'secondary-container': '#534529',
+        'on-secondary-container': '#F6E0BA',
+        'tertiary': '#B0C6F9',
+        'on-tertiary': '#173059',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'background': '#090E1C',
+        'on-background': '#F4EFE6',
+        'surface': '#0E1321',
+        'surface-dim': '#090E1C',
+        'surface-bright': '#252A39',
+        'surface-container-lowest': '#090E1C',
+        'surface-container-low': '#161B2A',
+        'surface-container': '#1A1F2E',
+        'surface-container-high': '#252A39',
+        'surface-container-highest': '#303444',
+        'on-surface': '#F4EFE6',
+        'on-surface-variant': '#D1C5B4',
+        'outline': '#9A8F80',
+        'outline-variant': '#4E4639',
+        'ivory': '#F4EFE6',
+        'antique-gold': '#C5A059',
+        'midnight-deep': '#090E1C',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '72px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.8px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '220ms',
+        'threshold-glow': '600ms',
+        'door-open': '1200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'threshold-glow': '0ms',
+        'door-open': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'threshold-glow': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'door-open': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;family=Raleway:wght@300;400;500;600&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
 
-<main id="drive">
-<canvas id="scene" aria-label="A winding mountain road climbing toward a sunlit peak"></canvas>
-<div id="intro"><small>Chapter II · Five projects</small><h1>Where I Could Go</h1>
-<button class="cta" id="begin">Start the climb ↑</button></div>
-<article hidden aria-live="polite"><small></small><h1></h1><p></p><a></a></article>
-<div id="stops" aria-label="Project stops"></div>
-</main>
-<footer><button id="back">← The road</button><span id="altitude">Scroll to drive</span><button id="next" class="cta">Drive ↑</button></footer>
-<script>
-const projects = [
-  [
-    "Elevation 01 · Base Foothills",
-    "01. Robotics",
-    "How do you turn a sequence of blocks into movement? LEGO robotics and the micro:bit gave me a way to test that question with my hands.",
-    "road.html",
-    "Revisit the first stop ↗"
-  ],
-  [
-    "Elevation 02 · Lower Slope",
-    "02. NeedsTracker",
-    "Compare survey responses with available services by ZIP code to see where food, housing and utility assistance fall short.",
-    "https://github.com/psitaula/NeedsTracker",
-    "View on GitHub ↗"
-  ],
-  [
-    "Elevation 03 · The Bend",
-    "03. Voice in WebXR",
-    "What would it feel like to answer a call in a virtual world? This DevFest Florida workshop connects a WebXR scene to the Vonage Voice API.",
-    "https://github.com/psitaula/devfest-florida-2026-webxr-voice-workshop",
-    "View on GitHub ↗"
-  ],
-  [
-    "Elevation 04 · Steep Ridge",
-    "04. Policy Track",
-    "Choose a state to explore four years of Senate votes alongside news coverage and AI summaries of the policies behind them.",
-    "https://github.com/psitaula/RealNews",
-    "View on GitHub ↗"
-  ],
-  [
-    "Elevation 05 · The Summit",
-    "05. Open Sesame",
-    "The road you just traveled is a project, too. Each turn connects a memory to something I wanted to build. The sign ahead opens the map of what comes next.",
-    "https://github.com/psitaula/OpenSesameCreativeProject",
-    "View on GitHub ↗"
-  ]
-];
-const get = id => document.getElementById(id);
-const canvas = get('scene'), ctx = canvas.getContext('2d');
-const photo = new Image();
-const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-const card = document.querySelector('article');
-const clamp = t => Math.max(0,Math.min(1,t));
-const smooth = t => t*t*(3-2*t);
-const {sin,cos} = Math;
-let w,h,progress=0,current=-1,frame=0;
-function go(i){
-  if(i<0) return location.assign('road.html');
-  if(i>5) return location.assign('summit.html');
-  scrollTo({top:(document.documentElement.scrollHeight-innerHeight)*i/5,behavior:reduced.matches?'instant':'smooth'});
-}
-for(let i=5;i>=0;i--){
-  const button=document.createElement('button');
-  button.textContent=i?'0'+i:'△';
-  button.title=i?projects[i-1][1]:'Mountain overview';
-  button.setAttribute('aria-label',button.title);
-  button.onclick=()=>go(i);
-  get('stops').append(button);
-}
-get('begin').onclick=()=>go(1);
-get('back').onclick=()=>go(current-1);
-get('next').onclick=()=>go(current+1);
-addEventListener('keydown',e=>{
-  if(e.altKey||e.metaKey||e.ctrlKey) return;
-  const dir={ArrowRight:1,ArrowLeft:-1,ArrowDown:1,ArrowUp:-1}[e.key];
-  if(dir){e.preventDefault();if(!e.repeat)go(Math.min(5,Math.max(0,current+dir)))}
-});
-function update(){
-  progress=clamp(scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight))*5;
-  const i=Math.round(progress);
-  get('intro').hidden=progress>.2;
-  card.style.opacity=reduced.matches?1:clamp(1.7-3.7*Math.abs(progress-i));
-  if(current!==i){
-    current=i;
-    card.hidden=!i;
-    if(i){
-      const [stage,title,body,url,link]=projects[i-1];
-      const [label,heading,copy,anchor]=card.children;
-      label.textContent=stage;
-      heading.textContent=title;
-      copy.textContent=body;
-      anchor.href=url;
-      anchor.textContent=link;
-      card.scrollTop=0;
+    html {
+      scroll-behavior: smooth;
     }
-    [...get('stops').children].forEach((b,j)=>5-j===i?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current'));
-    get('back').textContent=['← The road','← Overview','← Previous'][Math.min(2,i)];
-    get('next').textContent=i===5?'Summit ↗':i?'Next project ↑':'Drive ↑';
-  }
-  get('altitude').textContent=progress<.1?'Scroll to drive':Math.round(6000+progress*1600).toLocaleString('en-US')+' ft';
-  if(!frame)frame=requestAnimationFrame(render);
-}
-function resize(){
-  w=innerWidth;h=innerHeight;
-  const ratio=Math.min(devicePixelRatio,1.6);
-  canvas.width=w*ratio;canvas.height=h*ratio;
-  ctx.setTransform(ratio,0,0,ratio,0,0);
-  update();
-}
-// Project a winding road in world coordinates relative to the driver's heading.
-const bend = s => 15*sin(s/34)+5*sin(s/17);
-function render(){
-  frame=0;
-  if(!photo.naturalWidth)return;
-  const p=reduced.matches?Math.round(progress):progress;
-  const zoom=smooth(clamp(p*1.5));
-  const travel=Math.max(0,p-.4)*90;
-  const heading=(bend(travel+8)-bend(travel))/8;
-  const scale=Math.max(w/photo.width,h/photo.height)*(1+zoom*(.36+p*.065));
-  const W=photo.width*scale,H=photo.height*scale;
-  const pan=heading*.11*zoom;
-  ctx.drawImage(photo,(w-W)/2-W*pan,(h-H)*(.12+.52*zoom),W,H);
-  if(!zoom)return;
-  ctx.save();
-  ctx.globalAlpha=smooth(clamp((zoom-.3)/.7));
-  const horizon=h*(.61+.03*sin(travel/43));
-  const focal=Math.min(w*.88,h*1.12);
-  const near=3*focal/(h-horizon);
-  const project=z=>{
-    const depth=focal/z;
-    const dx=bend(travel+z)-bend(travel)-heading*z;
-    return [w/2+dx*depth*.57,horizon+depth*3,depth];
-  };
-  // Render far to near so the verge, stripes and guide posts turn together.
-  const fade=ctx.createLinearGradient(0,horizon,0,h);
-  fade.addColorStop(0,'#202b2d00');fade.addColorStop(.24,'#333833cc');fade.addColorStop(1,'#171c1a');
-  ctx.fillStyle=fade;ctx.fillRect(0,horizon,w,h-horizon);
-  const base=ctx.globalAlpha;
-  const step=Math.max(.8,(h-horizon)/440);
-  for(let y=horizon+3*focal/140;y<h+step;y+=step){
-    const z=3*focal/(y-horizon);
-    const [x,,d]=project(z);
-    const s=travel+z;
-    const grit=sin(s*123)*3+cos(s*53)*2;
-    ctx.globalAlpha=base*clamp((140-z)/60);
-    function strip(offset,width,color){
-      ctx.fillStyle=color;
-      ctx.fillRect(x+offset*d,y,width*d,step+1);
+
+    .story-section {
+      min-height: 100vh;
+      scroll-snap-align: start;
     }
-    strip(-3.7,7.4,'#716456');
-    const v=45+grit+15*(1-y/h);
-    strip(-3.4,6.8,'rgb('+v+','+(v+2)+','+(v+7)+')');
-    strip(-3.23,.08,'#ddd6c4');strip(3.15,.08,'#ddd6c4');
-    if(s%7<3)strip(-.055,.11,'#e9bc69');
-  }
-  for(let s=Math.floor((travel+135)/8)*8;s>travel+near;s-=8){
-    const z=s-travel,[x,y,d]=project(z);
-    ctx.globalAlpha=base*clamp((135-z)/45);
-    for(const side of [-1,1]){
-      const a=x+side*d*3.85;
-      ctx.fillStyle='#191d20';ctx.fillRect(a,y-d*.96,d*.1,d*.96);
-      ctx.fillStyle='#ffcd7d';ctx.fillRect(a,y-d*.92,d*.1,d*.18);
-      const b=x+side*d*(6+2*cos(s));
-      const size=(3+sin(s)*1.6)*d*(1-p*.13);
-      ctx.fillStyle=side<0?'#102120':'#192622';
-      for(let j=0;j<5;j++){
-        const t=y-size*(1-j*.15),r=size*(.09+j*.035);
-        ctx.beginPath();ctx.moveTo(b,t);ctx.lineTo(b+r,t+size*.4);ctx.lineTo(b-r,t+size*.4);ctx.fill();
+
+    .milestone-lockup {
+      transition: border-color 420ms cubic-bezier(0.22, 1, 0.36, 1), transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+
+    .milestone-lockup.is-inactive {
+      transform: translateY(10px);
+    }
+
+    .cp-photo-frame {
+      transition: opacity 380ms cubic-bezier(0.22, 1, 0.36, 1), filter 380ms cubic-bezier(0.22, 1, 0.36, 1), transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, filter, transform;
+    }
+
+    .chapter-link {
+      position: relative;
+    }
+    .chapter-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 100%;
+      height: 1px;
+      background-color: #E9C176;
+      transform: scaleX(0);
+      transform-origin: right center;
+      transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .chapter-link:hover::after,
+    .chapter-link[aria-current="true"]::after {
+      transform: scaleX(1);
+      transform-origin: left center;
+    }
+
+    .elev-dot {
+      transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1), background-color 280ms ease, border-color 280ms ease;
+    }
+    .elev-dot[aria-current="true"] {
+      transform: scale(1.35);
+      background-color: #E9C176;
+      border-color: #E9C176;
+    }
+  </style>
+<style>
+    #horizons-map-panel {overflow-y:auto; align-items:safe center; min-height:0}
+    #horizons-map-panel > div {flex-shrink:0}
+    @media(max-width:760px){
+      body header {flex-direction:column; gap:12px; padding:16px 8px}
+      header nav[aria-label] {gap:12px; text-align:center}
+      header nav a.chapter-link {font-size:11px; line-height:1.35; letter-spacing:0}
+      body main, body .story-section, body footer {padding-inline:16px}
+      body footer {gap:8px; flex-wrap:wrap; justify-content:center}
+      body .door-stage {max-width:88vw}
+      body .story-section {padding-top:120px; padding-bottom:160px}
+      .story-section .cp-photo-frame {height:110px}
+      #horizons-map-panel {padding:8px}
+    }
+    @media(prefers-reduced-motion:reduce){*{transition-duration:0s!important; animation:none!important; scroll-behavior:auto!important}}
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary overflow-x-hidden">
+
+  <!-- Fixed 3/4 Elevated Mountain Landscape & Integrated Winding Road Canvas -->
+  <canvas id="mountain-road-canvas" class="fixed inset-0 w-full h-full z-0" aria-hidden="true"></canvas>
+
+  <!-- Fixed Cursor-Following Golden Dust & Milestone Dissolve Particles -->
+  <canvas id="particle-canvas" class="pointer-events-none fixed inset-0 w-full h-full z-30" aria-hidden="true"></canvas>
+
+  <!-- Fixed Top Understated Navigation (Shell Parity) -->
+  <header class="fixed top-0 left-0 right-0 z-30 w-full px-page-margin pt-gutter-xl pb-gutter-md flex items-center justify-between bg-gradient-to-b from-background/75 via-background/30 to-transparent">
+    <div class="flex items-center gap-gutter-md">
+      <span class="inline-block w-2 h-2 rounded-full bg-primary" aria-hidden="true"></span>
+      <div class="flex flex-col">
+        <span class="font-label text-label-md text-on-surface uppercase tracking-widest" data-design-text-token="label-md">Pristine Sitaula</span>
+      </div>
+    </div>
+
+    <nav aria-label="Story Chapters" class="flex items-center gap-gutter-xl">
+      <a href="road.html" class="chapter-link font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change uppercase tracking-widest">
+        <span data-design-text-token="label-md">Where I&#39;ve Been</span>
+      </a>
+      <a href="#overview" aria-current="true" class="chapter-link font-label text-label-md text-primary transition-colors duration-state-change ease-state-change uppercase tracking-widest">
+        <span data-design-text-token="label-md">Where I Could Go</span>
+      </a>
+      <a href="summit.html" class="chapter-link font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change uppercase tracking-widest">
+        <span data-design-text-token="label-md">What We Can Build</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- Vertical Elevation Milestone Rail -->
+  <aside aria-label="Mountain Elevation Milestones" class="fixed right-page-margin top-1/2 -translate-y-1/2 z-30 hidden lg:flex flex-col items-end gap-gutter-md">
+    <button type="button" data-stage-jump="4" class="elev-jump group flex items-center gap-gutter-sm text-right" title="05. Summit Panorama">
+      <span class="font-label text-label-sm text-outline group-hover:text-primary transition-colors uppercase tracking-widest" data-design-text-token="label-sm">Summit</span>
+      <span class="elev-dot w-2.5 h-2.5 rounded-full border border-outline bg-background/80"></span>
+    </button>
+    <button type="button" data-stage-jump="3" class="elev-jump group flex items-center gap-gutter-sm text-right" title="04. Steep Final Ascent">
+      <span class="font-label text-label-sm text-outline group-hover:text-primary transition-colors uppercase tracking-widest" data-design-text-token="label-sm">Ridge</span>
+      <span class="elev-dot w-2.5 h-2.5 rounded-full border border-outline bg-background/80"></span>
+    </button>
+    <button type="button" data-stage-jump="2" class="elev-jump group flex items-center gap-gutter-sm text-right" title="03. The Mountain Bend">
+      <span class="font-label text-label-sm text-outline group-hover:text-primary transition-colors uppercase tracking-widest" data-design-text-token="label-sm">Bend</span>
+      <span class="elev-dot w-2.5 h-2.5 rounded-full border border-outline bg-background/80"></span>
+    </button>
+    <button type="button" data-stage-jump="1" class="elev-jump group flex items-center gap-gutter-sm text-right" title="02. Diagonal Ascent">
+      <span class="font-label text-label-sm text-outline group-hover:text-primary transition-colors uppercase tracking-widest" data-design-text-token="label-sm">Slope</span>
+      <span class="elev-dot w-2.5 h-2.5 rounded-full border border-outline bg-background/80"></span>
+    </button>
+    <button type="button" data-stage-jump="0" class="elev-jump group flex items-center gap-gutter-sm text-right" title="01. Base Foothills">
+      <span class="font-label text-label-sm text-outline group-hover:text-primary transition-colors uppercase tracking-widest" data-design-text-token="label-sm">Base</span>
+      <span class="elev-dot w-2.5 h-2.5 rounded-full border border-outline bg-background/80" aria-current="true"></span>
+    </button>
+  </aside>
+
+  <!-- Scroll-Driven 5-Stage Mountain Ascent Story -->
+  <main id="mountain-story" class="relative z-20 w-full pb-24">
+    <section id="overview" class="min-h-screen flex flex-col justify-center items-start px-page-margin">
+      <div class="font-label text-label-sm uppercase tracking-widest text-primary">Chapter II · Five projects</div>
+      <h1 class="font-display text-headline-lg-mobile md:text-headline-lg my-4">Where I Could Go</h1>
+      <a href="#stage-0" class="font-label text-label-md text-primary uppercase tracking-widest">Scroll to climb ↓</a>
+    </section>
+
+    <!-- STAGE 01: Base Foothills (Starry Midnight Sky) -->
+    <section id="stage-0" data-stage="0" class="story-section w-full max-w-7xl mx-auto px-page-margin pt-24 pb-32 flex items-start md:items-center">
+      <article class="milestone-lockup w-full max-w-sm flex flex-col gap-gutter-md bg-background/70 backdrop-blur-sm border border-outline-variant/40 rounded-sm p-gutter-lg">
+        <div class="cp-photo-frame relative aspect-[16/10] w-full bg-surface-container-low/85 border border-outline-variant/60 rounded-sm overflow-hidden flex items-center justify-center">
+          <img src alt="Project 01" class="hidden w-full h-full object-cover">
+          <div class="flex flex-col items-center justify-center text-center p-gutter-md gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-lg text-primary/70" aria-hidden="true">smart_toy</span>
+            <span class="font-label text-label-sm text-outline uppercase tracking-widest" data-design-text-token="label-sm">Physical computing</span>
+          </div>
+          <span class="pointer-events-none absolute top-2 left-2 w-3 h-3 border-t border-l border-primary/50" aria-hidden="true"></span>
+          <span class="pointer-events-none absolute top-2 right-2 w-3 h-3 border-t border-r border-primary/50" aria-hidden="true"></span>
+          <span class="pointer-events-none absolute bottom-2 left-2 w-3 h-3 border-b border-l border-primary/50" aria-hidden="true"></span>
+          <span class="pointer-events-none absolute bottom-2 right-2 w-3 h-3 border-b border-r border-primary/50" aria-hidden="true"></span>
+        </div>
+
+        <div class="flex flex-col items-start text-left gap-gutter-sm">
+          <span class="font-label text-label-sm text-primary uppercase tracking-widest" data-design-text-token="label-sm">Elevation 01 · Base Foothills</span>
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">01. Robotics</h1>
+          <!-- COMPONENT: typography-body -->
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">How do you turn a sequence of blocks into movement? LEGO robotics and the micro:bit gave me a way to test that question with my hands.</p>
+          <span class="font-label text-label-sm text-outline uppercase tracking-widest pt-gutter-xs" data-design-text-token="label-sm">Block code · Hardware</span>
+          <a class="text-primary underline underline-offset-4" href="road.html">Revisit the first stop ↗</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- STAGE 02: Diagonal Ascent Across the Mountainside -->
+    <section id="stage-1" data-stage="1" class="story-section w-full max-w-7xl mx-auto px-page-margin pt-24 pb-32 flex items-start md:items-center">
+      <article class="milestone-lockup is-inactive w-full max-w-sm flex flex-col gap-gutter-md bg-background/70 backdrop-blur-sm border border-outline-variant/40 rounded-sm p-gutter-lg">
+        <div class="cp-photo-frame relative aspect-[16/10] w-full bg-surface-container-low/85 border border-outline-variant/60 rounded-sm overflow-hidden flex items-center justify-center">
+          <img src alt="Project 02" class="hidden w-full h-full object-cover">
+          <div class="flex flex-col items-center justify-center text-center p-gutter-md gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-lg text-primary/70" aria-hidden="true">location_on</span>
+            <span class="font-label text-label-sm text-outline uppercase tracking-widest" data-design-text-token="label-sm">Community resources</span>
+          </div>
+          <span class="pointer-events-none absolute top-2 left-2 w-3 h-3 border-t border-l border-primary/50" aria-hidden="true"></span>
+          <span class="pointer-events-none absolute top-2 right-2 w-3 h-3 border-t border-r border-primary/50" aria-hidden="true"></span>
+          <span class="pointer-events-none absolute bottom-2 left-2 w-3 h-3 border-b border-l border-primary/50" aria-hidden="true"></span>
+          <span class="pointer-events-none absolute bottom-2 right-2 w-3 h-3 border-b border-r border-primary/50" aria-hidden="true"></span>
+        </div>
+
+        <div class="flex flex-col items-start text-left gap-gutter-sm">
+          <span class="font-label text-label-sm text-primary uppercase tracking-widest" data-design-text-token="label-sm">Elevation 02 · Lower Slope</span>
+          <h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">02. NeedsTracker</h2>
+          <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">Compare survey responses with available services by ZIP code to see where food, housing and utility assistance fall short.</p>
+          <span class="font-label text-label-sm text-outline uppercase tracking-widest pt-gutter-xs" data-design-text-token="label-sm">Java · Community data</span>
+          <a class="text-primary underline underline-offset-4" href="https://github.com/psitaula/NeedsTracker">View on GitHub ↗</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- STAGE 03: The Prominent Mountain Bend -->
+    <section id="stage-2" data-stage="2" class="story-section w-full max-w-7xl mx-auto px-page-margin pt-24 pb-32 flex items-start md:items-center">
+      <article class="milestone-lockup is-inactive w-full max-w-sm flex flex-col gap-gutter-md bg-background/70 backdrop-blur-sm border border-outline-variant/40 rounded-sm p-gutter-lg">
+        <div class="cp-photo-frame relative aspect-[16/10] w-full bg-surface-container-low/85 border border-outline-variant/60 rounded-sm overflow-hidden flex items-center justify-center">
+          <img src alt="Project 03" class="hidden w-full h-full object-cover">
+          <div class="flex flex-col items-center justify-center text-center p-gutter-md gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-lg text-primary/70" aria-hidden="true">headset</span>
+            <span class="font-label text-label-sm text-outline uppercase tracking-widest" data-design-text-token="label-sm">DevFest workshop</span>
+          </div>
+          <span class="pointer-events-none absolute top-2 left-2 w-3 h-3 border-t border-l border-primary/50" aria-hidden="true"></span>
+          <span class="pointer-events-none absolute top-2 right-2 w-3 h-3 border-t border-r border-primary/50" aria-hidden="true"></span>
+          <span class="pointer-events-none absolute bottom-2 left-2 w-3 h-3 border-b border-l border-primary/50" aria-hidden="true"></span>
+          <span class="pointer-events-none absolute bottom-2 right-2 w-3 h-3 border-b border-r border-primary/50" aria-hidden="true"></span>
+        </div>
+
+        <div class="flex flex-col items-start text-left gap-gutter-sm">
+          <span class="font-label text-label-sm text-primary uppercase tracking-widest" data-design-text-token="label-sm">Elevation 03 · The Bend</span>
+          <h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">03. Voice in WebXR</h2>
+          <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">What would it feel like to answer a call in a virtual world? This DevFest Florida workshop connects a WebXR scene to the Vonage Voice API.</p>
+          <span class="font-label text-label-sm text-outline uppercase tracking-widest pt-gutter-xs" data-design-text-token="label-sm">WebXR · Voice API</span>
+          <a class="text-primary underline underline-offset-4" href="https://github.com/psitaula/devfest-florida-2026-webxr-voice-workshop">View on GitHub ↗</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- STAGE 04: Steep Final Ridge Ascent -->
+    <section id="stage-3" data-stage="3" class="story-section w-full max-w-7xl mx-auto px-page-margin pt-24 pb-32 flex items-start md:items-center">
+      <article class="milestone-lockup is-inactive w-full max-w-sm flex flex-col gap-gutter-md bg-background/70 backdrop-blur-sm border border-outline-variant/40 rounded-sm p-gutter-lg">
+        <div class="cp-photo-frame relative aspect-[16/10] w-full bg-surface-container-low/85 border border-outline-variant/60 rounded-sm overflow-hidden flex items-center justify-center">
+          <img src alt="Project 04" class="hidden w-full h-full object-cover">
+          <div class="flex flex-col items-center justify-center text-center p-gutter-md gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-lg text-primary/70" aria-hidden="true">how_to_vote</span>
+            <span class="font-label text-label-sm text-outline uppercase tracking-widest" data-design-text-token="label-sm">Civic technology</span>
+          </div>
+          <span class="pointer-events-none absolute top-2 left-2 w-3 h-3 border-t border-l border-primary/50" aria-hidden="true"></span>
+          <span class="pointer-events-none absolute top-2 right-2 w-3 h-3 border-t border-r border-primary/50" aria-hidden="true"></span>
+          <span class="pointer-events-none absolute bottom-2 left-2 w-3 h-3 border-b border-l border-primary/50" aria-hidden="true"></span>
+          <span class="pointer-events-none absolute bottom-2 right-2 w-3 h-3 border-b border-r border-primary/50" aria-hidden="true"></span>
+        </div>
+
+        <div class="flex flex-col items-start text-left gap-gutter-sm">
+          <span class="font-label text-label-sm text-primary uppercase tracking-widest" data-design-text-token="label-sm">Elevation 04 · Steep Ridge</span>
+          <h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">04. Policy Track</h2>
+          <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">Choose a state to explore four years of Senate votes alongside news coverage and AI summaries of the policies behind them.</p>
+          <span class="font-label text-label-sm text-outline uppercase tracking-widest pt-gutter-xs" data-design-text-token="label-sm">Python · FastAPI · AI</span>
+          <a class="text-primary underline underline-offset-4" href="https://github.com/psitaula/RealNews">View on GitHub ↗</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- STAGE 05: The Summit Panorama (Warm Golden Sunrise) -->
+    <section id="stage-4" data-stage="4" class="story-section w-full max-w-7xl mx-auto px-page-margin pt-24 pb-32 flex items-start md:items-center">
+      <article class="milestone-lockup is-inactive w-full max-w-sm flex flex-col gap-gutter-md bg-background/70 backdrop-blur-sm border border-primary/35 rounded-sm p-gutter-lg">
+        <div class="cp-photo-frame relative aspect-[16/10] w-full bg-surface-container-low/85 border border-outline-variant/60 rounded-sm overflow-hidden flex items-center justify-center">
+          <img src alt="Project 05" class="hidden w-full h-full object-cover">
+          <div class="flex flex-col items-center justify-center text-center p-gutter-md gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-lg text-primary/70" aria-hidden="true">door_front</span>
+            <span class="font-label text-label-sm text-outline uppercase tracking-widest" data-design-text-token="label-sm">Interactive portfolio</span>
+          </div>
+          <span class="pointer-events-none absolute top-2 left-2 w-3 h-3 border-t border-l border-primary/50" aria-hidden="true"></span>
+          <span class="pointer-events-none absolute top-2 right-2 w-3 h-3 border-t border-r border-primary/50" aria-hidden="true"></span>
+          <span class="pointer-events-none absolute bottom-2 left-2 w-3 h-3 border-b border-l border-primary/50" aria-hidden="true"></span>
+          <span class="pointer-events-none absolute bottom-2 right-2 w-3 h-3 border-b border-r border-primary/50" aria-hidden="true"></span>
+        </div>
+
+        <div class="flex flex-col items-start text-left gap-gutter-sm">
+          <span class="font-label text-label-sm text-primary uppercase tracking-widest" data-design-text-token="label-sm">Elevation 05 · The Summit</span>
+          <h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">05. Open Sesame</h2>
+          <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">The road you just traveled is a project, too. Each turn connects a memory to something I wanted to build. The sign ahead opens the map of what comes next.</p>
+          <span class="font-label text-label-sm text-outline uppercase tracking-widest pt-gutter-xs" data-design-text-token="label-sm">Canvas · JavaScript · Stitch</span>
+          <a class="text-primary underline underline-offset-4" href="https://github.com/psitaula/OpenSesameCreativeProject">View on GitHub ↗</a>
+        </div>
+      </article>
+    </section>
+
+  </main>
+
+  <!-- Fixed Bottom Mountain Road Controls -->
+  <footer class="fixed bottom-0 left-0 right-0 z-30 w-full px-page-margin pt-gutter-md pb-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md bg-gradient-to-t from-background/90 via-background/50 to-transparent border-t border-outline-variant/30">
+    <div class="flex items-center gap-gutter-lg">
+      <a href="road.html" class="inline-flex items-center gap-gutter-sm font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change uppercase tracking-widest">
+        <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="label-md">Chapter I</span>
+      </a>
+
+      <button id="prev-cp-btn" type="button" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change uppercase tracking-widest disabled:opacity-30 disabled:pointer-events-none" disabled>
+        <span class="material-symbols-outlined text-body-lg" aria-hidden="true">chevron_left</span>
+        <span data-design-text-token="label-md">Previous</span>
+      </button>
+
+      <span id="stage-indicator" class="hidden md:inline-block font-label text-label-sm text-outline uppercase tracking-widest" data-design-text-token="label-sm">01 / 05 · Base Foothills</span>
+    </div>
+
+    <!-- COMPONENT: button-primary -->
+    <button id="next-cp-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md bg-surface-container-low border border-primary-container text-primary rounded-sm uppercase tracking-widest transition-colors duration-state-change ease-state-change hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary disabled:opacity-40 disabled:pointer-events-none">
+      <span id="next-cp-label" class="font-label text-label-lg" data-design-text-token="label-lg">Next Elevation</span>
+      <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+    </button>
+  </footer>
+
+  <script>
+    (function () {
+      const roadCanvas = document.getElementById('mountain-road-canvas');
+      const particleCanvas = document.getElementById('particle-canvas');
+      const sections = Array.from(document.querySelectorAll('.story-section'));
+      const lockups = Array.from(document.querySelectorAll('.milestone-lockup'));
+      const elevDots = Array.from(document.querySelectorAll('.elev-dot'));
+      const elevButtons = Array.from(document.querySelectorAll('[data-stage-jump]'));
+      const prevBtn = document.getElementById('prev-cp-btn');
+      const nextBtn = document.getElementById('next-cp-btn');
+      const nextLabel = document.getElementById('next-cp-label');
+      const stageIndicator = document.getElementById('stage-indicator');
+
+      const stageNames = [
+        'Base Foothills',
+        'Lower Slope',
+        'The Bend',
+        'Steep Ridge',
+        'Summit Panorama'
+      ];
+
+      let scrollProgress = -1;        // Continuous 0..4 driven by vertical scroll
+      let smoothProgress = -1;        // Eased 0..4 for cinematic camera & sky
+      let activeStage = -2;           // Discrete 0..4
+      let spawnGoldDissolve = null;
+
+      function lerp(a, b, t) {
+        return a + (b - a) * t;
       }
-    }
-  }
-  ctx.restore();
-}
-photo.onload=update;
-photo.src='peak.jpg';
-addEventListener('resize',resize);
-addEventListener('scroll',update,{passive:true});
-resize();
-if(location.hash==='#top')scrollTo(0,document.documentElement.scrollHeight);
-</script></body></html>
+
+      function clamp(v, min, max) {
+        return Math.max(min, Math.min(max, v));
+      }
+
+      function lerpColor(c1, c2, t) {
+        const r = Math.round(lerp(c1[0], c2[0], t));
+        const g = Math.round(lerp(c1[1], c2[1], t));
+        const b = Math.round(lerp(c1[2], c2[2], t));
+        return `rgb(${r}, ${g}, ${b})`;
+      }
+
+      // Cubic Bezier helper
+      function bezierPt(p0, p1, p2, p3, t) {
+        const u = 1 - t;
+        const tt = t * t;
+        const uu = u * u;
+        const uuu = uu * u;
+        const ttt = tt * t;
+        return {
+          x: uuu * p0.x + 3 * uu * t * p1.x + 3 * u * tt * p2.x + ttt * p3.x,
+          y: uuu * p0.y + 3 * uu * t * p1.y + 3 * u * tt * p2.y + ttt * p3.y
+        };
+      }
+
+      // Gradual winding trail climbing across the mountainside toward the distant summit
+      const roadSegments = [
+        // Segment 0: Wide foreground entry -> gradual diagonal sweep across lower slope
+        [
+          { x: 0.44, y: 1.04 },
+          { x: 0.56, y: 0.88 },
+          { x: 0.86, y: 0.80 },
+          { x: 0.82, y: 0.67 }
+        ],
+        // Segment 1: Gradual mid-mountain bend (curving gently left then right)
+        [
+          { x: 0.82, y: 0.67 },
+          { x: 0.78, y: 0.58 },
+          { x: 0.62, y: 0.56 },
+          { x: 0.68, y: 0.47 }
+        ],
+        // Segment 2: Gradual upper ridge ascent -> distant summit peak
+        [
+          { x: 0.68, y: 0.47 },
+          { x: 0.74, y: 0.40 },
+          { x: 0.84, y: 0.34 },
+          { x: 0.79, y: 0.28 }
+        ]
+      ];
+
+      function sampleRoad(tNorm) {
+        const t = clamp(tNorm, 0, 1);
+        const scaled = t * roadSegments.length;
+        const idx = Math.min(roadSegments.length - 1, Math.floor(scaled));
+        const localT = scaled - idx;
+        const seg = roadSegments[idx];
+        return bezierPt(seg[0], seg[1], seg[2], seg[3], localT);
+      }
+
+      const milestoneTs = [0.14, 0.35, 0.54, 0.74, 0.97];
+
+      // The camera and the lit section of trail follow the same Bezier curve.
+      function positionAt(prog) {
+        if (prog < 0) return milestoneTs[0] * (1 + prog);
+        const i = Math.min(3, Math.floor(prog));
+        return lerp(milestoneTs[i], milestoneTs[i+1], prog-i);
+      }
+      function getCamera(prog) {
+        const focus = sampleRoad(positionAt(prog));
+        const amount = clamp(prog+1,0,1);
+        const zoom = amount*amount*(3-2*amount);
+        const scale = 1 + zoom*(1.12 + .24*Math.sin(Math.PI*prog));
+        return {
+          scale,
+          panX: zoom*(.17-(focus.x-.5)*scale),
+          panY: zoom*(.04-(focus.y-.5)*scale)
+        };
+      }
+
+      // 1. Elevated 3/4 Side-View Mountain & Switchback Trail Renderer
+      if (roadCanvas) {
+        const rCtx = roadCanvas.getContext('2d');
+        let rw = 0;
+        let rh = 0;
+
+        // Deterministic starfield that fades into golden sunrise
+        const stars = [];
+        for (let s = 0; s < 110; s++) {
+          const s1 = Math.sin(s * 17.31) * 43758.5453;
+          const s2 = Math.sin(s * 83.17) * 43758.5453;
+          stars.push({
+            xFrac: s1 - Math.floor(s1),
+            yFrac: (s2 - Math.floor(s2)) * 0.50,
+            r: 0.55 + (s % 3) * 0.45,
+            phase: s * 0.72,
+            isKey: s % 9 === 0
+          });
+        }
+
+        function resizeRoad() {
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          rw = window.innerWidth;
+          rh = window.innerHeight;
+          roadCanvas.width = rw * dpr;
+          roadCanvas.height = rh * dpr;
+          rCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        function drawScene() {
+          rCtx.clearRect(0, 0, rw, rh);
+
+          smoothProgress = prefersReduced ? scrollProgress : lerp(smoothProgress, scrollProgress, .085);
+          const skyLightness = clamp(smoothProgress / 4, 0, 1);
+          const cam = getCamera(smoothProgress);
+          const now = Date.now() * 0.0012;
+
+          // 1. Sky Transition: Starry Midnight Blue (base) -> Warm Golden Sunrise (summit)
+          const zenithColor = lerpColor([9, 14, 28], [26, 40, 74], skyLightness);
+          const midSkyColor = lerpColor([15, 23, 45], [58, 70, 104], skyLightness);
+          const horizonColor = lerpColor([24, 34, 62], [186, 142, 78], skyLightness);
+
+          const skyGrad = rCtx.createLinearGradient(0, 0, 0, rh * 0.68);
+          skyGrad.addColorStop(0, zenithColor);
+          skyGrad.addColorStop(0.55, midSkyColor);
+          skyGrad.addColorStop(1, horizonColor);
+          rCtx.fillStyle = skyGrad;
+          rCtx.fillRect(0, 0, rw, rh);
+
+          // Stars (bright at base, fading softly into dawn at summit)
+          const starVis = Math.max(0.08, 0.92 - skyLightness * 0.82);
+          for (let s = 0; s < stars.length; s++) {
+            const st = stars[s];
+            const twinkle = 0.48 + 0.52 * Math.sin(now + st.phase);
+            const alpha = (st.isKey ? 0.75 : 0.38) * twinkle * starVis;
+            rCtx.beginPath();
+            rCtx.arc(st.xFrac * rw, st.yFrac * rh, st.r, 0, Math.PI * 2);
+            rCtx.fillStyle = `rgba(244, 239, 230, ${alpha.toFixed(3)})`;
+            rCtx.fill();
+          }
+
+          // Apply continuous 3/4 mountain camera transform
+          rCtx.save();
+          rCtx.translate(rw * 0.5 + cam.panX * rw, rh * 0.5 + cam.panY * rh);
+          rCtx.scale(cam.scale, cam.scale);
+          rCtx.translate(-rw * 0.5, -rh * 0.5);
+
+          const wx = (x) => x * rw;
+          const wy = (y) => y * rh;
+
+          // Rising Sun peeking over the distant left-center ridge
+          const sunX = wx(0.51);
+          const sunY = wy(lerp(0.43, 0.37, skyLightness));
+          const sunR = rw * lerp(0.026, 0.036, skyLightness);
+          const sunAura = rCtx.createRadialGradient(sunX, sunY, sunR * 0.35, sunX, sunY, rw * lerp(0.26, 0.42, skyLightness));
+          sunAura.addColorStop(0, `rgba(255, 224, 150, ${(0.45 + skyLightness * 0.42).toFixed(3)})`);
+          sunAura.addColorStop(0.32, `rgba(233, 193, 118, ${(0.18 + skyLightness * 0.28).toFixed(3)})`);
+          sunAura.addColorStop(1, 'rgba(9, 14, 28, 0)');
+          rCtx.fillStyle = sunAura;
+          rCtx.fillRect(wx(-0.2), wy(0), rw * 1.4, rh);
+
+          // Sun disc (warm glowing amber-gold rising sun peeking over the ridge)
+          rCtx.beginPath();
+          rCtx.arc(sunX, sunY, sunR, 0, Math.PI * 2);
+          rCtx.fillStyle = lerpColor([217, 138, 62], [233, 193, 118], skyLightness);
+          rCtx.globalAlpha = 0.62 + skyLightness * 0.36;
+          rCtx.fill();
+          rCtx.globalAlpha = 1;
+
+          // 2. Distant Layered Mountain Ridges on the Left (soft atmospheric fog gradients)
+          const r1Grad = rCtx.createLinearGradient(0, wy(0.38), 0, wy(0.60));
+          r1Grad.addColorStop(0, lerpColor([24, 33, 58], [76, 86, 114], skyLightness));
+          r1Grad.addColorStop(1, lerpColor([14, 20, 36], [42, 52, 78], skyLightness));
+          rCtx.fillStyle = r1Grad;
+          rCtx.beginPath();
+          rCtx.moveTo(wx(-0.2), wy(0.52));
+          rCtx.lineTo(wx(0.12), wy(0.43));
+          rCtx.lineTo(wx(0.30), wy(0.48));
+          rCtx.lineTo(wx(0.47), wy(0.40));
+          rCtx.lineTo(wx(0.65), wy(0.45));
+          rCtx.lineTo(wx(0.65), wy(1.2));
+          rCtx.lineTo(wx(-0.2), wy(1.2));
+          rCtx.closePath();
+          rCtx.fill();
+
+          const r2Grad = rCtx.createLinearGradient(0, wy(0.48), 0, wy(0.72));
+          r2Grad.addColorStop(0, lerpColor([19, 27, 48], [58, 68, 94], skyLightness));
+          r2Grad.addColorStop(1, lerpColor([11, 16, 30], [28, 36, 58], skyLightness));
+          rCtx.fillStyle = r2Grad;
+          rCtx.beginPath();
+          rCtx.moveTo(wx(-0.2), wy(0.60));
+          rCtx.lineTo(wx(0.15), wy(0.52));
+          rCtx.lineTo(wx(0.34), wy(0.57));
+          rCtx.lineTo(wx(0.54), wy(0.49));
+          rCtx.lineTo(wx(0.65), wy(0.53));
+          rCtx.lineTo(wx(0.65), wy(1.2));
+          rCtx.lineTo(wx(-0.2), wy(1.2));
+          rCtx.closePath();
+          rCtx.fill();
+
+          const r3Grad = rCtx.createLinearGradient(0, wy(0.58), 0, wy(0.84));
+          r3Grad.addColorStop(0, lerpColor([14, 20, 38], [36, 45, 68], skyLightness));
+          r3Grad.addColorStop(1, '#090E1C');
+          rCtx.fillStyle = r3Grad;
+          rCtx.beginPath();
+          rCtx.moveTo(wx(-0.2), wy(0.70));
+          rCtx.lineTo(wx(0.18), wy(0.63));
+          rCtx.lineTo(wx(0.39), wy(0.67));
+          rCtx.lineTo(wx(0.56), wy(0.60));
+          rCtx.lineTo(wx(0.56), wy(1.2));
+          rCtx.lineTo(wx(-0.2), wy(1.2));
+          rCtx.closePath();
+          rCtx.fill();
+
+          // 3. Distant Massive Mountain — Left Sunlit Sloping Face (peak at (0.79, 0.27))
+          const litFaceGrad = rCtx.createLinearGradient(wx(0.50), wy(0.34), wx(0.68), wy(0.92));
+          litFaceGrad.addColorStop(0, lerpColor([64, 68, 92], [176, 134, 76], skyLightness));
+          litFaceGrad.addColorStop(0.28, lerpColor([36, 44, 68], [94, 86, 98], skyLightness));
+          litFaceGrad.addColorStop(0.65, lerpColor([20, 28, 48], [34, 44, 68], skyLightness));
+          litFaceGrad.addColorStop(1, '#0B1020');
+
+          rCtx.fillStyle = litFaceGrad;
+          rCtx.beginPath();
+          rCtx.moveTo(wx(-0.15), wy(1.15));
+          rCtx.lineTo(wx(0.06), wy(0.92));
+          rCtx.lineTo(wx(0.26), wy(0.74));
+          rCtx.lineTo(wx(0.40), wy(0.62));
+          rCtx.lineTo(wx(0.52), wy(0.51));
+          rCtx.lineTo(wx(0.62), wy(0.42));
+          rCtx.lineTo(wx(0.71), wy(0.33));
+          rCtx.lineTo(wx(0.79), wy(0.27)); // Distant Summit Peak
+          rCtx.lineTo(wx(0.96), wy(0.43));
+          rCtx.lineTo(wx(1.16), wy(0.70));
+          rCtx.lineTo(wx(1.20), wy(1.18));
+          rCtx.closePath();
+          rCtx.fill();
+
+          // Warm sunlit golden wash along the upper-left flank in the background
+          const sunFlankGrad = rCtx.createRadialGradient(wx(0.61), wy(0.43), 4, wx(0.61), wy(0.43), rw * 0.22);
+          sunFlankGrad.addColorStop(0, `rgba(233, 193, 118, ${(0.26 + skyLightness * 0.36).toFixed(3)})`);
+          sunFlankGrad.addColorStop(0.5, `rgba(197, 160, 89, ${(0.10 + skyLightness * 0.16).toFixed(3)})`);
+          sunFlankGrad.addColorStop(1, 'rgba(233, 193, 118, 0)');
+          rCtx.save();
+          rCtx.beginPath();
+          rCtx.moveTo(wx(0.26), wy(0.74));
+          rCtx.lineTo(wx(0.62), wy(0.42));
+          rCtx.lineTo(wx(0.79), wy(0.27));
+          rCtx.lineTo(wx(0.68), wy(0.56));
+          rCtx.closePath();
+          rCtx.clip();
+          rCtx.fillStyle = sunFlankGrad;
+          rCtx.fillRect(wx(0.24), wy(0.24), rw * 0.58, rh * 0.55);
+          rCtx.restore();
+
+          // Broken snowfields, picking up the rising light on the western face.
+          for (const [shade, points] of [
+            ['rgba(181,196,221,.55)', [[.79,.27],[.742,.345],[.771,.323],[.753,.376],[.791,.305],[.808,.34]]],
+            ['rgba(255,219,157,.55)', [[.79,.27],[.765,.318],[.775,.302],[.767,.332],[.79,.292]]],
+            ['rgba(155,179,207,.36)', [[.79,.27],[.826,.342],[.812,.33],[.841,.39],[.792,.303]]]
+          ]) {
+            rCtx.beginPath();
+            points.forEach(([x,y])=>rCtx.lineTo(wx(x),wy(y)));
+            rCtx.closePath(); rCtx.fillStyle=shade; rCtx.fill();
+          }
+          // Sculpted diagonal ridge creases & ravines on the sunlit left flank
+          rCtx.fillStyle = 'rgba(8, 12, 24, 0.42)';
+          rCtx.beginPath();
+          rCtx.moveTo(wx(0.79), wy(0.27));
+          rCtx.lineTo(wx(0.60), wy(0.54));
+          rCtx.lineTo(wx(0.36), wy(0.78));
+          rCtx.lineTo(wx(0.46), wy(0.84));
+          rCtx.lineTo(wx(0.68), wy(0.58));
+          rCtx.closePath();
+          rCtx.fill();
+
+          rCtx.fillStyle = 'rgba(7, 11, 22, 0.52)';
+          rCtx.beginPath();
+          rCtx.moveTo(wx(0.68), wy(0.54));
+          rCtx.lineTo(wx(0.38), wy(0.82));
+          rCtx.lineTo(wx(0.14), wy(1.08));
+          rCtx.lineTo(wx(0.32), wy(1.14));
+          rCtx.lineTo(wx(0.66), wy(0.76));
+          rCtx.closePath();
+          rCtx.fill();
+
+          // Subtle dark pine/rock silhouette tufts along the left ridge & inner slopes
+          rCtx.fillStyle = '#090E1C';
+          const pineAnchors = [
+            { x: 0.25, y: 0.75, h: 11 }, { x: 0.265, y: 0.735, h: 15 }, { x: 0.28, y: 0.72, h: 9 },
+            { x: 0.39, y: 0.63, h: 10 }, { x: 0.405, y: 0.615, h: 13 },
+            { x: 0.47, y: 0.68, h: 12 }, { x: 0.485, y: 0.665, h: 16 }, { x: 0.50, y: 0.655, h: 11 },
+            { x: 0.31, y: 0.87, h: 15 }, { x: 0.325, y: 0.855, h: 18 }, { x: 0.34, y: 0.84, h: 13 }
+          ];
+          pineAnchors.forEach(function (pa) {
+            const px = wx(pa.x);
+            const py = wy(pa.y);
+            rCtx.beginPath();
+            rCtx.moveTo(px - 3, py + 2);
+            rCtx.lineTo(px, py - pa.h);
+            rCtx.lineTo(px + 3, py + 2);
+            rCtx.closePath();
+            rCtx.fill();
+          });
+
+          // Warm golden sunrise rim along the sunlit left ridge edge
+          rCtx.strokeStyle = `rgba(233, 193, 118, ${(0.28 + skyLightness * 0.60).toFixed(3)})`;
+          rCtx.lineWidth = 1.6;
+          rCtx.beginPath();
+          rCtx.moveTo(wx(0.26), wy(0.74));
+          rCtx.lineTo(wx(0.52), wy(0.51));
+          rCtx.lineTo(wx(0.71), wy(0.33));
+          rCtx.lineTo(wx(0.79), wy(0.27));
+          rCtx.stroke();
+
+          // 4. Right Shadowed Face (deep midnight-blue silhouette to the right of the trail spine)
+          const SAMPLES = 150;
+          const roadPts = [];
+          for (let i = 0; i <= SAMPLES; i++) {
+            const t = i / SAMPLES;
+            const pt = sampleRoad(t);
+            const nextPt = sampleRoad(Math.min(1, t + 0.005));
+            const prevPt = sampleRoad(Math.max(0, t - 0.005));
+            const dx = wx(nextPt.x - prevPt.x);
+            const dy = wy(nextPt.y - prevPt.y);
+            const len = Math.hypot(dx, dy) || 1;
+            const nx = -dy / len;
+            const ny = dx / len;
+            // Gradual foreground trail tapering smoothly to a fine distant ribbon at the summit
+            const hw = lerp(24, 2.2, Math.pow(t, 0.72));
+            roadPts.push({ t, x: wx(pt.x), y: wy(pt.y), nx, ny, hw });
+          }
+
+          rCtx.fillStyle = '#070B16';
+          rCtx.beginPath();
+          rCtx.moveTo(wx(0.79), wy(0.27));
+          rCtx.lineTo(wx(0.96), wy(0.43));
+          rCtx.lineTo(wx(1.16), wy(0.70));
+          rCtx.lineTo(wx(1.20), wy(1.18));
+          rCtx.lineTo(wx(0.44), wy(1.18));
+          for (let i = 0; i <= SAMPLES; i++) {
+            rCtx.lineTo(roadPts[i].x, roadPts[i].y);
+          }
+          rCtx.closePath();
+          rCtx.fill();
+
+          // Foreground dark slope anchor at bottom-left
+          rCtx.fillStyle = '#070B16';
+          rCtx.beginPath();
+          rCtx.moveTo(wx(0.02), wy(1.18));
+          rCtx.lineTo(wx(0.26), wy(0.92));
+          rCtx.lineTo(wx(0.46), wy(0.84));
+          rCtx.lineTo(wx(0.44), wy(1.18));
+          rCtx.closePath();
+          rCtx.fill();
+
+          // 5. Gradual Winding Trail (Luminous Warm Ivory-Gold Ribbon with Organic Grassy Edge Tufts)
+          rCtx.lineJoin = 'round';
+          rCtx.lineCap = 'round';
+
+          const trailGrad = rCtx.createLinearGradient(wx(0.44), wy(1.02), wx(0.79), wy(0.28));
+          trailGrad.addColorStop(0, '#F4EFE6');
+          trailGrad.addColorStop(0.55, '#EFE0C4');
+          trailGrad.addColorStop(1, '#FFF6E3');
+
+          rCtx.fillStyle = trailGrad;
+          rCtx.beginPath();
+          for (let i = 0; i <= SAMPLES; i++) {
+            const p = roadPts[i];
+            const ix = p.x + p.nx * p.hw;
+            const iy = p.y + p.ny * p.hw;
+            if (i === 0) rCtx.moveTo(ix, iy);
+            else rCtx.lineTo(ix, iy);
+          }
+          for (let i = SAMPLES; i >= 0; i--) {
+            const p = roadPts[i];
+            const ox = p.x - p.nx * p.hw;
+            const oy = p.y - p.ny * p.hw;
+            rCtx.lineTo(ox, oy);
+          }
+          rCtx.closePath();
+          rCtx.fill();
+
+          // Organic dark grassy/rocky edge notches along the lower & mid trail borders
+          rCtx.strokeStyle = '#070B16';
+          rCtx.lineWidth = 1.25;
+          rCtx.beginPath();
+          for (let i = 2; i < SAMPLES * 0.62; i += 2) {
+            const p = roadPts[i];
+            const tuftLen = (1 - p.t) * (4 + (i % 3) * 2.5);
+            const ix = p.x + p.nx * p.hw;
+            const iy = p.y + p.ny * p.hw;
+            rCtx.moveTo(ix, iy);
+            rCtx.lineTo(ix - p.nx * tuftLen * 0.5, iy - tuftLen);
+
+            const ox = p.x - p.nx * p.hw;
+            const oy = p.y - p.ny * p.hw;
+            rCtx.moveTo(ox, oy);
+            rCtx.lineTo(ox + p.nx * tuftLen * 0.5, oy - tuftLen);
+          }
+          rCtx.stroke();
+
+          // Subtle summit figures / twin beacons at the distant peak
+          rCtx.fillStyle = '#090E1C';
+          rCtx.fillRect(wx(0.786), wy(0.256), 2.2, 6);
+          rCtx.fillRect(wx(0.791), wy(0.258), 2.2, 5);
+
+          // 6. Five Elevation Milestone Beacons along the Switchbacks
+          const pulse = 0.5 + 0.5 * Math.sin(now * 2.2);
+          const distance = positionAt(smoothProgress);
+          rCtx.save();
+          rCtx.strokeStyle='#f4cc82';
+          rCtx.shadowColor='#df9c42';
+          rCtx.shadowBlur=10;
+          rCtx.lineWidth=2/cam.scale;
+          rCtx.beginPath();
+          for(let t=0;t<distance;t+=.003){
+            const point=sampleRoad(t);
+            rCtx.lineTo(wx(point.x),wy(point.y));
+          }
+          const here=sampleRoad(distance);
+          rCtx.lineTo(wx(here.x),wy(here.y));
+          rCtx.stroke();
+          rCtx.beginPath();
+          rCtx.arc(wx(here.x),wy(here.y),5/cam.scale,0,2*Math.PI);
+          rCtx.fillStyle='#fff3d6'; rCtx.fill(); rCtx.restore();
+          milestoneTs.forEach(function (mt, idx) {
+            const pt = sampleRoad(mt);
+            const mx = wx(pt.x);
+            const my = wy(pt.y);
+            const dist = Math.abs(smoothProgress - idx);
+            const isCurrent = dist < 0.55;
+            const isPassed = smoothProgress >= idx - 0.15;
+
+            if (isCurrent) {
+              const auraR = 14 + pulse * 8;
+              const aura = rCtx.createRadialGradient(mx, my, 2, mx, my, auraR);
+              aura.addColorStop(0, 'rgba(255, 236, 179, 0.65)');
+              aura.addColorStop(0.5, 'rgba(233, 193, 118, 0.25)');
+              aura.addColorStop(1, 'rgba(233, 193, 118, 0)');
+              rCtx.beginPath();
+              rCtx.arc(mx, my, auraR, 0, Math.PI * 2);
+              rCtx.fillStyle = aura;
+              rCtx.fill();
+            }
+
+            rCtx.beginPath();
+            rCtx.arc(mx, my, isCurrent ? 5.2 : 3.6, 0, Math.PI * 2);
+            rCtx.fillStyle = isPassed ? '#E9C176' : '#252A39';
+            rCtx.fill();
+            rCtx.strokeStyle = isPassed ? '#FFF3D6' : '#9A8F80';
+            rCtx.lineWidth = 1.4;
+            rCtx.stroke();
+          });
+
+          rCtx.restore();
+          requestAnimationFrame(drawScene);
+        }
+
+        window.addEventListener('resize', resizeRoad);
+        resizeRoad();
+        const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!prefersReduced) {
+          requestAnimationFrame(drawScene);
+        } else {
+          drawScene();
+        }
+      }
+
+      // 2. Cursor-Following Golden Dust & Milestone Dissolve Particles
+      if (particleCanvas) {
+        const ctx = particleCanvas.getContext('2d');
+        let width = 0;
+        let height = 0;
+        let particles = [];
+        let dissolveParticles = [];
+        const PARTICLE_COUNT = 55;
+        const mouse = { x: 0, y: 0, active: false };
+
+        function resize() {
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          width = window.innerWidth;
+          height = window.innerHeight;
+          particleCanvas.width = width * dpr;
+          particleCanvas.height = height * dpr;
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        function createParticle(randomY) {
+          const depth = Math.random();
+          return {
+            x: Math.random() * width,
+            y: randomY ? Math.random() * height : height + 16,
+            r: 0.6 + depth * 2.1,
+            vy: -(0.10 + depth * 0.34),
+            vx: (Math.random() - 0.5) * (0.10 + depth * 0.20),
+            alpha: 0.12 + depth * 0.36,
+            depth: depth,
+            phase: Math.random() * Math.PI * 2
+          };
+        }
+
+        function initParticles() {
+          resize();
+          particles = Array.from({ length: PARTICLE_COUNT }, () => createParticle(true));
+        }
+
+        spawnGoldDissolve = function (el) {
+          if (!el) return;
+          const rect = el.getBoundingClientRect();
+          if (rect.width === 0 || rect.height === 0) return;
+
+          const cols = 14;
+          const rows = 10;
+          const cx = rect.left + rect.width * 0.5;
+          const cy = rect.top + rect.height * 0.5;
+
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              const px = rect.left + ((c + Math.random() * 0.85) / cols) * rect.width;
+              const py = rect.top + ((r + Math.random() * 0.85) / rows) * rect.height;
+              const angle = Math.atan2(py - cy, px - cx) + (Math.random() - 0.5) * 0.5;
+              const speed = 0.55 + Math.random() * 2.1;
+
+              dissolveParticles.push({
+                x: px,
+                y: py,
+                vx: Math.cos(angle) * speed + (Math.random() - 0.35) * 0.8,
+                vy: Math.sin(angle) * speed - (0.5 + Math.random() * 1.2),
+                r: 1.0 + Math.random() * 2.2,
+                life: 0,
+                maxLife: 42 + Math.random() * 30,
+                glow: Math.random() > 0.58,
+                phase: Math.random() * Math.PI * 2
+              });
+            }
+          }
+        };
+
+        window.addEventListener('mousemove', function (e) {
+          mouse.x = e.clientX;
+          mouse.y = e.clientY;
+          mouse.active = true;
+        });
+
+        window.addEventListener('mouseleave', function () {
+          mouse.active = false;
+        });
+
+        function drawParticles() {
+          ctx.clearRect(0, 0, width, height);
+          const now = Date.now() * 0.0014;
+
+          for (let i = 0; i < particles.length; i++) {
+            const p = particles[i];
+            p.y += p.vy;
+            p.x += p.vx + Math.sin(p.phase + p.y * 0.012) * (0.08 + p.depth * 0.14);
+
+            if (mouse.active) {
+              const dx = mouse.x - p.x;
+              const dy = mouse.y - p.y;
+              const dist = Math.hypot(dx, dy);
+              const radius = 320;
+              if (dist > 4 && dist < radius) {
+                const pull = (1 - dist / radius) * (0.014 + p.depth * 0.026);
+                p.x += dx * pull;
+                p.y += dy * pull;
+              }
+            }
+
+            const twinkle = 0.62 + 0.38 * Math.sin(p.phase + now);
+            const a = p.alpha * twinkle;
+
+            if (p.y < -16) particles[i] = createParticle(false);
+
+            if (p.depth > 0.68) {
+              const halo = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 3.2);
+              halo.addColorStop(0, `rgba(255, 239, 215, ${(a * 0.9).toFixed(3)})`);
+              halo.addColorStop(0.4, `rgba(233, 193, 118, ${(a * 0.35).toFixed(3)})`);
+              halo.addColorStop(1, 'rgba(233, 193, 118, 0)');
+              ctx.beginPath();
+              ctx.arc(p.x, p.y, p.r * 3.2, 0, Math.PI * 2);
+              ctx.fillStyle = halo;
+              ctx.fill();
+            } else {
+              ctx.beginPath();
+              ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+              ctx.fillStyle = `rgba(233, 193, 118, ${a.toFixed(3)})`;
+              ctx.fill();
+            }
+          }
+
+          for (let j = dissolveParticles.length - 1; j >= 0; j--) {
+            const dp = dissolveParticles[j];
+            dp.life += 1;
+            if (dp.life >= dp.maxLife) {
+              dissolveParticles.splice(j, 1);
+              continue;
+            }
+            const progress = dp.life / dp.maxLife;
+            dp.vx *= 0.985;
+            dp.vy -= 0.018;
+            dp.x += dp.vx + Math.sin(dp.phase + dp.life * 0.14) * 0.45;
+            dp.y += dp.vy;
+
+            const alpha = (1 - Math.pow(progress, 1.4)) * 0.9;
+            ctx.beginPath();
+            ctx.arc(dp.x, dp.y, dp.r * (1 - progress * 0.35), 0, Math.PI * 2);
+            ctx.fillStyle = `rgba(233, 193, 118, ${alpha.toFixed(3)})`;
+            ctx.fill();
+          }
+
+          requestAnimationFrame(drawParticles);
+        }
+
+        window.addEventListener('resize', resize);
+        initParticles();
+        const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!prefersReduced) {
+          requestAnimationFrame(drawParticles);
+        } else {
+          drawParticles();
+        }
+      }
+
+      // 3. Scroll-Driven Stage Sync & Controls
+      function updateActiveStage(newStage) {
+        if (newStage === activeStage) return;
+        const prevLockup = lockups[activeStage];
+        if (prevLockup && spawnGoldDissolve) {
+          const frame = prevLockup.querySelector('.cp-photo-frame');
+          if (frame) spawnGoldDissolve(frame);
+        }
+
+        activeStage = newStage;
+        lockups.forEach(function (lk, idx) {
+          lk.classList.toggle('is-inactive', idx !== activeStage);
+        });
+        elevDots.forEach(function (dot, idx) {
+          // elevDots are ordered top-to-bottom (4..0)
+          const stageIdx = 4 - idx;
+          if (stageIdx === activeStage) dot.setAttribute('aria-current', 'true');
+          else dot.removeAttribute('aria-current');
+        });
+
+        if (prevBtn) prevBtn.disabled = activeStage < 0;
+        if (nextLabel) {
+          nextLabel.textContent = activeStage < 0 ? 'Begin the climb' : activeStage === sections.length - 1 ? 'Continue to Chapter III' : 'Next Elevation';
+        }
+        if (stageIndicator) {
+          const num = String(activeStage + 1).padStart(2, '0');
+          stageIndicator.textContent = activeStage < 0 ? "Mountain overview" : `${num} / 05 · ${stageNames[activeStage]}`;
+        }
+      }
+
+      function onScroll() {
+        const stops = [0,...sections.map(el => el.getBoundingClientRect().top + scrollY)];
+        const y = Math.max(0,scrollY);
+        let i=0;
+        while(i<4 && y>=stops[i+1]) i++;
+        scrollProgress = i-1+clamp((y-stops[i])/Math.max(1,stops[i+1]-stops[i]),0,1);
+        updateActiveStage(Math.round(scrollProgress));
+      }
+
+      window.addEventListener('resize',onScroll);
+      window.addEventListener('keydown', e=>{
+        if(e.altKey || e.ctrlKey || e.metaKey) return;
+        if(e.key==='ArrowRight' || e.key==='ArrowLeft'){
+          e.preventDefault();
+          scrollToStage(clamp(activeStage+(e.key==='ArrowRight'?1:-1),-1,4));
+        }
+      });
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      function scrollToStage(idx) {
+        const target = idx < 0 ? document.getElementById("overview") : sections[clamp(idx, 0, sections.length - 1)];
+        if (target) target.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
+      }
+
+      elevButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const idx = parseInt(btn.getAttribute('data-stage-jump'), 10);
+          if (!isNaN(idx)) scrollToStage(idx);
+        });
+      });
+
+      if (nextBtn) {
+        nextBtn.addEventListener('click', function () {
+          if (activeStage < sections.length - 1) {
+            scrollToStage(activeStage + 1);
+          } else {
+            window.location.href = 'summit.html';
+          }
+        });
+      }
+
+      if (prevBtn) {
+        prevBtn.addEventListener('click', function () {
+          if (activeStage >= 0) {
+            scrollToStage(activeStage - 1);
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

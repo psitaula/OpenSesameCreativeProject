@@ -1,42 +1,403 @@
-<!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Summit Overlook · Pristine Sitaula</title>
-<link rel="stylesheet" href="alpine.css">
-</head><body>
-<header><a href="index.html">Pristine Sitaula</a>
-<nav><a href="road.html">Where I've Been</a><a href="climb.html">Where I Could Go</a><a aria-current="page" href="summit.html">What We Can Build</a></nav></header>
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chapter III: What We Can Build — Open Sesame</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ac1b043b41c53b83===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#E9C176',
+        'on-primary': '#261900',
+        'primary-container': '#C5A059',
+        'on-primary-container': '#261900',
+        'secondary': '#D9C4A0',
+        'on-secondary': '#3C2E15',
+        'secondary-container': '#534529',
+        'on-secondary-container': '#F6E0BA',
+        'tertiary': '#B0C6F9',
+        'on-tertiary': '#173059',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'background': '#090E1C',
+        'on-background': '#F4EFE6',
+        'surface': '#0E1321',
+        'surface-dim': '#090E1C',
+        'surface-bright': '#252A39',
+        'surface-container-lowest': '#090E1C',
+        'surface-container-low': '#161B2A',
+        'surface-container': '#1A1F2E',
+        'surface-container-high': '#252A39',
+        'surface-container-highest': '#303444',
+        'on-surface': '#F4EFE6',
+        'on-surface-variant': '#D1C5B4',
+        'outline': '#9A8F80',
+        'outline-variant': '#4E4639',
+        'ivory': '#F4EFE6',
+        'antique-gold': '#C5A059',
+        'midnight-deep': '#090E1C',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '72px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.8px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '220ms',
+        'threshold-glow': '600ms',
+        'door-open': '1200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'threshold-glow': '0ms',
+        'door-open': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'threshold-glow': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'door-open': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;family=Raleway:wght@300;400;500;600&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
 
-<main>
-<img class="overlook" src="view.jpg" alt="Sunrise over an alpine ridge above the clouds">
-<div class="vista"><small>Chapter III · Summit overlook</small><h1>Above the Clouds.</h1>
-<button id="open">Explore my horizons ↗</button></div>
-<button id="sign" aria-label="Summit, 14000 feet. Open the map of my horizons" aria-haspopup="dialog"><img src="sign.png" alt="Summit · 14000 feet"></button>
-</main>
-<footer style="width:auto"><a href="climb.html#top">← Back to the climb</a></footer>
-<dialog aria-labelledby="title" id="atlas">
-<button id="close" aria-label="Close map" autofocus>×</button>
-<div class="sheet">
-<div id="map">
-<svg viewBox="0 0 600 600" aria-hidden="true">
-<path d="M300 300 Q236 294 250 258 T203 226 Q171 222 185 198 T155 166 L146 133"/>
-<path d="M300 300 C330 270 404 290 375 241 S415 212 408 173 Q395 152 458 121"/>
-<path d="M300 300 Q243 328 256 353 T197 391 Q161 397 176 425 T141 469"/>
-<path d="M300 300 Q309 370 360 349 C407 340 369 407 425 403 S443 452 466 472"/>
-<circle cx="300" cy="300" r="14" fill="#fff6dd" stroke="#23372e" stroke-width="3"/>
-<polygon points="300,290 309,306 291,306" fill="#23372e"/>
-<text x="300" y="338" fill="#182c25" font-family="Georgia" font-size="21" text-anchor="middle" stroke="#fff6dd" stroke-width="6" paint-order="stroke">Summit</text>
-</svg>
-</div>
-<section class="notes">
-<small>Trail guide · 14,000 ft</small><h2 id="title">My Horizons</h2>
-<p>Choose a trail from the summit.</p>
-<div aria-live="polite"><small id="category"></small><h3 id="name"></h3><p id="description"></p><b id="focus"></b></div>
-<div id="choices"></div>
-</section></div></dialog>
-<script>
-const pathData = [
+    .chapter-link {
+      position: relative;
+    }
+    .chapter-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 100%;
+      height: 1px;
+      background-color: #E9C176;
+      transform: scaleX(0);
+      transform-origin: right center;
+      transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .chapter-link:hover::after,
+    .chapter-link[aria-current="true"]::after {
+      transform: scaleX(1);
+      transform-origin: left center;
+    }
+
+    @keyframes signGlow {
+      0%, 100% {
+        box-shadow: 0 0 24px rgba(233, 193, 118, 0.14), inset 0 0 16px rgba(233, 193, 118, 0.06);
+      }
+      50% {
+        box-shadow: 0 0 36px rgba(233, 193, 118, 0.28), inset 0 0 22px rgba(233, 193, 118, 0.12);
+      }
+    }
+
+    .summit-sign-plaque {
+      animation: signGlow 3.6s ease-in-out infinite;
+      transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1), border-color 280ms ease;
+    }
+    .summit-sign-btn:hover .summit-sign-plaque,
+    .summit-sign-btn:focus-visible .summit-sign-plaque {
+      transform: translateY(-4px);
+      border-color: #E9C176;
+    }
+
+    .map-path-line {
+      transition: stroke 260ms ease, stroke-width 260ms ease, opacity 260ms ease;
+    }
+    .map-node-group {
+      cursor: pointer;
+    }
+    .map-node-ring {
+      transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1), fill 260ms ease, stroke 260ms ease;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .map-node-group:hover .map-node-ring {
+      transform: scale(1.18);
+    }
+  </style>
+<style>
+    #horizons-map-panel {overflow-y:auto; align-items:safe center; min-height:0}
+    #horizons-map-panel > div {flex-shrink:0}
+    @media(max-width:760px){
+      body header {flex-direction:column; gap:12px; padding:16px 8px}
+      header nav[aria-label] {gap:12px; text-align:center}
+      header nav a.chapter-link {font-size:11px; line-height:1.35; letter-spacing:0}
+      body main, body .story-section, body footer {padding-inline:16px}
+      body footer {gap:8px; flex-wrap:wrap; justify-content:center}
+      body .door-stage {max-width:88vw}
+      body .story-section {padding-top:120px; padding-bottom:160px}
+      .story-section .cp-photo-frame {height:110px}
+      #horizons-map-panel {padding:8px}
+    }
+    @media(prefers-reduced-motion:reduce){*{transition-duration:0s!important; animation:none!important; scroll-behavior:auto!important}}
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary overflow-x-hidden">
+
+  <!-- Panoramic Summit Horizon & Layered Mountain View Canvas -->
+  <canvas id="summit-canvas" class="fixed inset-0 w-full h-full z-0" aria-hidden="true"></canvas>
+
+  <!-- Ambient Golden Summit Dust & Click Particles -->
+  <canvas id="particle-canvas" class="pointer-events-none fixed inset-0 w-full h-full z-30" aria-hidden="true"></canvas>
+
+  <!-- Fixed Top Understated Navigation (Shell Parity) -->
+  <header class="fixed top-0 left-0 right-0 z-30 w-full px-page-margin pt-gutter-xl pb-gutter-md flex items-center justify-between bg-gradient-to-b from-background/75 via-background/30 to-transparent">
+    <div class="flex items-center gap-gutter-md">
+      <span class="inline-block w-2 h-2 rounded-full bg-primary" aria-hidden="true"></span>
+      <div class="flex flex-col">
+        <span class="font-label text-label-md text-on-surface uppercase tracking-widest" data-design-text-token="label-md">Pristine Sitaula</span>
+      </div>
+    </div>
+
+    <nav aria-label="Story Chapters" class="flex items-center gap-gutter-xl">
+      <a href="road.html" class="chapter-link font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change uppercase tracking-widest">
+        <span data-design-text-token="label-md">Where I&#39;ve Been</span>
+      </a>
+      <a href="climb.html" class="chapter-link font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change uppercase tracking-widest">
+        <span data-design-text-token="label-md">Where I Could Go</span>
+      </a>
+      <a href="#summit-view" aria-current="true" class="chapter-link font-label text-label-md text-primary transition-colors duration-state-change ease-state-change uppercase tracking-widest">
+        <span data-design-text-token="label-md">What We Can Build</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- Main Summit Overlook View -->
+  <main id="summit-view" class="relative z-20 min-h-screen w-full max-w-7xl mx-auto px-page-margin pt-28 pb-28 flex flex-col justify-between">
+
+    <!-- Top-Left Editorial Summit Framing (Leaves Center & Horizon Wide Open) -->
+    <section id="summit-intro" class="w-full max-w-md flex flex-col items-start gap-gutter-sm pt-gutter-lg">
+      <span class="font-label text-label-sm text-primary uppercase tracking-widest" data-design-text-token="label-sm">Chapter III · Summit Overlook</span>
+      <!-- COMPONENT: typography-display -->
+      <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">Above the Clouds.</h1>
+      <!-- COMPONENT: typography-body -->
+      <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty max-w-prose">From the top of the ridge, the whole range opens out toward the morning light—every valley behind, and every horizon ahead.</p>
+    </section>
+
+    <!-- Diegetic Summit Signpost: "My Horizons" -->
+    <section id="summit-sign-section" class="w-full flex justify-center md:justify-end items-end pb-gutter-xl pr-0 md:pr-12">
+      <button id="open-horizons-btn" aria-label="Summit, 14000 feet. Open my horizons map" type="button" class="summit-sign-btn group relative flex flex-col items-center focus-visible:outline-none" aria-expanded="false" aria-controls="horizons-map-panel">
+        <svg class="summit-sign-plaque" viewBox="0 0 300 234" width="300" aria-hidden="true" style="max-width:74vw;filter:drop-shadow(0 10px 12px #090c1980)">
+          <path d="M138 230V9L145 2L162 6L166 230Z" fill="#49352d" stroke="#bf9258"/>
+          <path d="M145 222L147 14M155 135L158 230" stroke="#211d24" stroke-width="3"/>
+          <path d="M5 32L25 21L105 23L127 19L276 21L296 30L289 58L297 61L290 93L242 96L225 92L14 98L3 86L11 62L2 58Z" fill="#50372e" stroke="#e9bb77" stroke-width="2"/>
+          <path d="M26 101L259 98L278 107L270 140L243 146L44 145L19 137L29 118L21 115Z" fill="#38292a" stroke="#c2925d" stroke-width="2"/>
+          <path d="M14 40Q58 30 118 32M268 80L180 86M30 86L115 84M259 112L214 108M64 137L139 138" fill="none" stroke="#bc8451" opacity=".6"/>
+          <g fill="#efcb88"><circle cx="28" cy="60" r="4"/><circle cx="272" cy="58" r="4"/><circle cx="46" cy="122" r="3"/><circle cx="253" cy="122" r="3"/></g>
+          <g fill="#ffe8b7" text-anchor="middle"><text x="150" y="73" font-family="Playfair Display,serif" font-size="37" letter-spacing="4">SUMMIT</text>
+          <text x="150" y="129" font-family="Source Code Pro,monospace" font-size="19" letter-spacing="3">14000 FEET</text></g>
+          <path d="M103 232L128 218L145 222L171 208L188 221L216 232Z" fill="#141929" stroke="#766045"/>
+        </svg>
+      </button>
+    </section>
+
+  </main>
+
+  <!-- Interactive Horizons Map Overlay (Revealed when Summit Sign is clicked) -->
+  <section id="horizons-map-panel" hidden aria-label="Map of Future Horizons" class="fixed inset-0 z-40 w-full min-h-screen bg-background/95 flex items-center justify-center p-gutter-md md:p-page-margin">
+    <div class="w-full max-w-6xl bg-surface border border-outline-variant rounded-sm flex flex-col overflow-hidden">
+
+      <!-- Map Header Bar -->
+      <div class="px-gutter-lg py-gutter-md border-b border-outline-variant/60 flex items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-primary uppercase tracking-widest" data-design-text-token="label-sm">Summit Cartography · Choose a Direction</span>
+          <h2 class="font-display text-headline-md text-on-surface" data-design-text-token="headline-md">Map of My Horizons</h2>
+        </div>
+
+        <!-- COMPONENT: button-icon -->
+        <button id="close-horizons-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Return to summit view" class="inline-flex items-center justify-center w-10 h-10 bg-surface-container-low border border-outline-variant text-on-surface-variant rounded-full transition-colors duration-state-change ease-state-change hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <!-- Map Grid: Left Interactive Branching Paths SVG + Right Selected Path Details -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+
+        <!-- Interactive Topographic Paths Map -->
+        <div class="lg:col-span-7 relative bg-surface-container-lowest p-gutter-lg flex items-center justify-center border-b lg:border-b-0 lg:border-r border-outline-variant/60 min-h-96">
+          <svg id="horizons-svg" viewBox="0 0 680 440" class="w-full h-auto max-h-[440px]" role="group" aria-label="Interactive map showing four branching paths from the mountain summit">
+            <defs>
+              <radialGradient id="mapHorizonGlow" cx="72%" cy="22%" r="60%">
+                <stop offset="0%" stop-color="#E9C176" stop-opacity="0.22"></stop>
+                <stop offset="55%" stop-color="#C5A059" stop-opacity="0.06"></stop>
+                <stop offset="100%" stop-color="#090E1C" stop-opacity="0"></stop>
+              </radialGradient>
+            </defs>
+
+            <!-- Subtle Horizon Glow -->
+            <rect width="680" height="440" fill="url(#mapHorizonGlow)"></rect>
+
+            <defs>
+              <pattern id="grid" width="55" height="55" patternUnits="userSpaceOnUse"><path d="M55 0H0V55" fill="none" stroke="#c7ae7c" opacity=".19"/></pattern>
+              <pattern id="firs" width="23" height="22" patternUnits="userSpaceOnUse"><path d="M4 13L9 3L14 13H10V17H8V13Z" fill="#78978c" opacity=".45"/></pattern>
+            </defs>
+            <rect width="680" height="440" fill="url(#grid)"/>
+            <g id="relief" fill="none" stroke="#b69d72" stroke-width=".9" opacity=".36"></g>
+            <path d="M0 126L101 105L152 152L95 207L0 238Z M370 440L438 378L545 388L597 440Z" fill="url(#firs)"/>
+            <path d="M37 440Q78 377 44 312T72 225Q87 178 124 171T178 89L239 0" stroke="#6399a9" fill="none" stroke-width="3"/>
+            <path d="M51 305Q15 294 31 251T77 220Q118 208 84 255T51 305Z" fill="#274960" stroke="#7baeb6"/>
+            <path d="M231 425Q209 384 281 365T380 301T463 288Q517 290 576 268T680 259" stroke="#76a4b9" stroke-width="2" fill="none" opacity=".8"/>
+            <g fill="#d4bf96" font-size="11" letter-spacing="2" font-family="serif"><text x="106" y="78">PINE PASS</text><text x="260" y="401">SOUTH FORK</text><text x="480" y="48">EAST RIDGE</text></g>
+            <!-- Compass Rose (Top Left) -->
+            <g transform="translate(64, 62)" stroke="#9A8F80" stroke-width="1" fill="none" opacity="0.65">
+              <circle cx="0" cy="0" r="20"></circle>
+              <line x1="0" y1="-26" x2="0" y2="26"></line>
+              <line x1="-26" y1="0" x2="26" y2="0"></line>
+              <text x="0" y="-31" text-anchor="middle" fill="#E9C176" stroke="none" font-size="10" font-family="Source Code Pro, monospace">N</text>
+            </g>
+
+            <!-- Branching Horizon Trails from Summit Origin (110, 340) -->
+            <path id="trail-0" d="M 110 340 Q147 310 152 264T205 194Q250 184 231 157T315 95" fill="none" stroke="#E9C176" stroke-width="3" stroke-linecap="round" class="map-path-line"></path>
+            <path id="trail-1" d="M 110 340 Q177 315 207 257T306 215Q343 219 373 173T455 125" fill="none" stroke="#9A8F80" stroke-width="2" stroke-dasharray="6 5" stroke-linecap="round" class="map-path-line" opacity="0.65"></path>
+            <path id="trail-2" d="M 110 340 Q181 329 248 297T362 268Q418 271 455 236T555 215" fill="none" stroke="#9A8F80" stroke-width="2" stroke-dasharray="6 5" stroke-linecap="round" class="map-path-line" opacity="0.65"></path>
+            <path id="trail-3" d="M 110 340 Q157 367 217 340T330 325Q372 349 421 324T508 339L565 325" fill="none" stroke="#9A8F80" stroke-width="2" stroke-dasharray="6 5" stroke-linecap="round" class="map-path-line" opacity="0.65"></path>
+
+            <!-- Summit Origin Marker -->
+            <g transform="translate(110, 340)">
+              <circle cx="0" cy="0" r="14" fill="#161B2A" stroke="#E9C176" stroke-width="2"></circle>
+              <circle cx="0" cy="0" r="5" fill="#E9C176"></circle>
+              <text x="0" y="32" text-anchor="middle" fill="#F4EFE6" font-size="11" font-family="Source Code Pro, monospace" letter-spacing="1.2">THE SUMMIT</text>
+            </g>
+
+            <!-- Destination Node 01: Autonomous Systems -->
+            <g class="map-node-group" data-path-index="0" transform="translate(315, 95)" tabindex="0" role="button" aria-label="Path 1: Autonomous Systems">
+              <circle class="map-node-ring" cx="0" cy="0" r="16" fill="#E9C176" stroke="#F4EFE6" stroke-width="2"></circle>
+              <text x="0" y="4" text-anchor="middle" fill="#261900" font-size="11" font-weight="600" font-family="Source Code Pro, monospace">01</text>
+              <text x="0" y="-26" text-anchor="middle" fill="#F4EFE6" font-size="12" font-family="Playfair Display, serif">Autonomous Systems</text>
+            </g>
+
+            <!-- Destination Node 02: Human-Centered AI -->
+            <g class="map-node-group" data-path-index="1" transform="translate(455, 125)" tabindex="0" role="button" aria-label="Path 2: Human-Centered AI">
+              <circle class="map-node-ring" cx="0" cy="0" r="15" fill="#1A1F2E" stroke="#C5A059" stroke-width="2"></circle>
+              <text x="0" y="4" text-anchor="middle" fill="#E9C176" font-size="11" font-weight="600" font-family="Source Code Pro, monospace">02</text>
+              <text x="0" y="-25" text-anchor="middle" fill="#D1C5B4" font-size="12" font-family="Playfair Display, serif">Human-Centered AI</text>
+            </g>
+
+            <!-- Destination Node 03: Applied Research -->
+            <g class="map-node-group" data-path-index="2" transform="translate(555, 215)" tabindex="0" role="button" aria-label="Path 3: Applied Research">
+              <circle class="map-node-ring" cx="0" cy="0" r="15" fill="#1A1F2E" stroke="#C5A059" stroke-width="2"></circle>
+              <text x="0" y="4" text-anchor="middle" fill="#E9C176" font-size="11" font-weight="600" font-family="Source Code Pro, monospace">03</text>
+              <text x="0" y="-25" text-anchor="middle" fill="#D1C5B4" font-size="12" font-family="Playfair Display, serif">Applied Research</text>
+            </g>
+
+            <!-- Destination Node 04: Creative Engineering -->
+            <g class="map-node-group" data-path-index="3" transform="translate(565, 325)" tabindex="0" role="button" aria-label="Path 4: Creative Engineering">
+              <circle class="map-node-ring" cx="0" cy="0" r="15" fill="#1A1F2E" stroke="#C5A059" stroke-width="2"></circle>
+              <text x="0" y="4" text-anchor="middle" fill="#E9C176" font-size="11" font-weight="600" font-family="Source Code Pro, monospace">04</text>
+              <text x="0" y="34" text-anchor="middle" fill="#D1C5B4" font-size="12" font-family="Playfair Display, serif">Creative Engineering</text>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Selected Path Editorial Detail Panel -->
+        <div class="lg:col-span-5 p-gutter-xl flex flex-col justify-between gap-gutter-lg bg-surface-container-low">
+          <div class="flex flex-col gap-gutter-md">
+            <!-- Path Selector Pills -->
+            <div class="flex flex-wrap items-center gap-gutter-xs" role="tablist" aria-label="Select Horizon Path">
+              <button type="button" data-path-tab="0" class="path-tab px-gutter-md py-gutter-xs rounded-sm border border-primary bg-primary text-on-primary font-label text-label-sm uppercase tracking-widest">01</button>
+              <button type="button" data-path-tab="1" class="path-tab px-gutter-md py-gutter-xs rounded-sm border border-outline-variant bg-surface text-on-surface-variant hover:border-primary font-label text-label-sm uppercase tracking-widest">02</button>
+              <button type="button" data-path-tab="2" class="path-tab px-gutter-md py-gutter-xs rounded-sm border border-outline-variant bg-surface text-on-surface-variant hover:border-primary font-label text-label-sm uppercase tracking-widest">03</button>
+              <button type="button" data-path-tab="3" class="path-tab px-gutter-md py-gutter-xs rounded-sm border border-outline-variant bg-surface text-on-surface-variant hover:border-primary font-label text-label-sm uppercase tracking-widest">04</button>
+            </div>
+
+            <span id="path-eyebrow" class="font-label text-label-sm text-primary uppercase tracking-widest" data-design-text-token="label-sm">Horizon 01 · Systems &amp; Orchestration</span>
+            <h3 id="path-title" class="font-display text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">Autonomous Systems</h3>
+            <p id="path-desc" class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">Designing resilient multi-step agentic workflows that turn messy, real-world intent into dependable execution—without losing human oversight.</p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-outline-variant/50">
+            <span class="font-label text-label-sm text-outline uppercase tracking-widest" data-design-text-token="label-sm">Focus &amp; Direction</span>
+            <p id="path-focus" class="font-label text-label-md text-secondary uppercase tracking-widest" data-design-text-token="label-md">Agentic Pipelines · Tool Use · Reliability</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Fixed Bottom Navigation Bar (Shell Parity) -->
+  <footer class="fixed bottom-0 left-0 right-0 z-30 w-full px-page-margin pt-gutter-md pb-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md bg-gradient-to-t from-background/90 via-background/50 to-transparent border-t border-outline-variant/30">
+    <div class="flex items-center gap-gutter-lg">
+      <a href="climb.html" class="inline-flex items-center gap-gutter-sm font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change uppercase tracking-widest">
+        <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="label-md">Chapter II</span>
+      </a>
+
+      <span class="hidden md:inline-block font-label text-label-sm text-outline uppercase tracking-widest" data-design-text-token="label-sm">Summit · Horizon Overlook</span>
+    </div>
+
+    <!-- COMPONENT: button-primary -->
+    <button id="footer-horizons-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md bg-surface-container-low border border-primary-container text-primary rounded-sm uppercase tracking-widest transition-colors duration-state-change ease-state-change hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+      <span class="font-label text-label-lg" data-design-text-token="label-lg">Open Horizons Map</span>
+      <span class="material-symbols-outlined text-body-lg" aria-hidden="true">explore</span>
+    </button>
+  </footer>
+
+  <script>
+    (function () {
+      const summitCanvas = document.getElementById('summit-canvas');
+      const particleCanvas = document.getElementById('particle-canvas');
+      const openHorizonsBtn = document.getElementById('open-horizons-btn');
+      const footerHorizonsBtn = document.getElementById('footer-horizons-btn');
+      const closeHorizonsBtn = document.getElementById('close-horizons-btn');
+      const mapPanel = document.getElementById('horizons-map-panel');
+
+      const pathData = [
         {
           eyebrow: 'Horizon 01 · Systems & Orchestration',
           title: 'Autonomous Systems',
@@ -62,34 +423,431 @@ const pathData = [
           focus: 'Design Systems · Motion · Storytelling'
         }
       ];
-const get = id => document.getElementById(id);
-const atlas = get('atlas');
-for (const id of ['sign','open']) get(id).onclick = () => { atlas.showModal(); atlas.scrollTop = 0; };
-get('close').onclick = () => atlas.close();
-atlas.onclick = e => { if(e.target === atlas) atlas.close(); };
-const trails = [...document.querySelectorAll('#map path')];
-function select(i) {
-  const item = pathData[i];
-  get('category').textContent = item.eyebrow;
-  get('name').textContent = item.title;
-  get('description').textContent = item.desc;
-  get('focus').textContent = item.focus;
-  trails.forEach((path,j) => path.classList.toggle('active',i===j));
-  document.querySelectorAll('[data-path]').forEach(b => b.setAttribute('aria-pressed',Number(b.dataset.path)===i));
-}
-trails.forEach((trail,i) => {
-  const end = trail.getPointAtLength(trail.getTotalLength());
-  trail.onclick = () => select(i);
-  for (const group of ['map','choices']) {
-    const b = document.createElement('button');
-    b.dataset.path = i;
-    b.textContent = group==='map' ? pathData[i].title : '0'+(i+1);
-    b.setAttribute('aria-label',pathData[i].title);
-    b.style.left = end.x/6+'%';
-    b.style.top = end.y/6+'%';
-    b.onclick = trail.onclick;
-    get(group).append(b);
-  }
-});
-select(0);
-</script></body></html>
+
+      // ---------------------------------------------------------
+      // 1. Panoramic Mountain Summit & Horizon Canvas
+      // ---------------------------------------------------------
+      let spawnGoldBurst = null;
+
+      if (summitCanvas && summitCanvas.getContext) {
+        const ctx = summitCanvas.getContext('2d');
+        let w = 0;
+        let h = 0;
+        let stars = [];
+
+        function initStars() {
+          stars = Array.from({ length: 75 }, function () {
+            return {
+              x: Math.random(),
+              y: Math.random() * 0.42,
+              r: Math.random() * 1.3 + 0.35,
+              phase: Math.random() * Math.PI * 2,
+              speed: Math.random() * 0.008 + 0.003
+            };
+          });
+        }
+
+        function resizeSummit() {
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          w = window.innerWidth;
+          h = window.innerHeight;
+          summitCanvas.width = Math.floor(w * dpr);
+          summitCanvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        function drawRidge(points, fillStyle, strokeStyle) {
+          const ridge=[points[0]];
+          for(let i=1;i<points.length;i++){
+            const [x,y]=points[i-1], [u,v]=points[i];
+            for(let j=1;j<=24;j++){
+              const t=j/24;
+              const grain=Math.sin(Math.PI*t)*(.012*Math.sin(11*t+23*y)+.005*Math.cos(j*8+x*70));
+              ridge.push([x+(u-x)*t,y+(v-y)*t+grain]);
+            }
+          }
+          points=ridge;
+          ctx.beginPath();
+          ctx.moveTo(points[0][0] * w, points[0][1] * h);
+          for (let i = 1; i < points.length; i++) {
+            ctx.lineTo(points[i][0] * w, points[i][1] * h);
+          }
+          ctx.lineTo(w, h);
+          ctx.lineTo(0, h);
+          ctx.closePath();
+          ctx.fillStyle = fillStyle;
+          ctx.fill();
+          if (strokeStyle) {
+            ctx.beginPath();
+            ctx.moveTo(points[0][0] * w, points[0][1] * h);
+            for (let i = 1; i < points.length; i++) {
+              ctx.lineTo(points[i][0] * w, points[i][1] * h);
+            }
+            ctx.strokeStyle = strokeStyle;
+            ctx.lineWidth = 1.25;
+            ctx.stroke();
+          }
+        }
+
+        function renderSummit(time) {
+          // 1) Dawn-at-the-Summit Sky Gradient
+          const skyGrad = ctx.createLinearGradient(0, 0, 0, h * 0.72);
+          skyGrad.addColorStop(0.0, '#090E1C');
+          skyGrad.addColorStop(0.32, '#151D34');
+          skyGrad.addColorStop(0.62, '#2B324B');
+          skyGrad.addColorStop(0.84, '#7E5A38');
+          skyGrad.addColorStop(1.0, '#D9A75A');
+          ctx.fillStyle = skyGrad;
+          ctx.fillRect(0, 0, w, h);
+
+          // 2) Faint High-Altitude Stars Fading Into Dawn
+          for (let i = 0; i < stars.length; i++) {
+            const s = stars[i];
+            const twinkle = 0.25 + 0.55 * Math.sin(time * s.speed + s.phase);
+            const fade = Math.max(0, 1 - s.y / 0.42);
+            ctx.fillStyle = 'rgba(244, 239, 230, ' + (twinkle * fade * 0.65).toFixed(3) + ')';
+            ctx.beginPath();
+            ctx.arc(s.x * w, s.y * h, s.r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          // 3) Rising Sun & Atmospheric Horizon Glow
+          const sunX = w * 0.54;
+          const sunY = h * 0.54;
+          const halo = ctx.createRadialGradient(sunX, sunY, 8, sunX, sunY, w * 0.46);
+          halo.addColorStop(0.0, 'rgba(255, 236, 190, 0.95)');
+          halo.addColorStop(0.12, 'rgba(233, 193, 118, 0.55)');
+          halo.addColorStop(0.38, 'rgba(197, 160, 89, 0.18)');
+          halo.addColorStop(1.0, 'rgba(9, 14, 28, 0)');
+          ctx.fillStyle = halo;
+          ctx.fillRect(0, 0, w, h);
+
+          ctx.fillStyle = 'rgba(255, 240, 200, 0.92)';
+          ctx.beginPath();
+          ctx.arc(sunX, sunY, Math.min(w, h) * 0.042, 0, Math.PI * 2);
+          ctx.fill();
+
+          // 4) Far Horizon Mountain Range (Soft Golden-Misted Silhouettes)
+          const farGrad = ctx.createLinearGradient(0, h * 0.44, 0, h * 0.68);
+          farGrad.addColorStop(0, '#4E4348');
+          farGrad.addColorStop(1, '#23263A');
+          drawRidge([
+            [0.0, 0.58], [0.12, 0.52], [0.24, 0.55], [0.36, 0.48],
+            [0.48, 0.53], [0.62, 0.47], [0.76, 0.52], [0.89, 0.46], [1.0, 0.53]
+          ], farGrad, 'rgba(233, 193, 118, 0.25)');
+
+          // Soft light on the distant spurs.
+          for(const [x,y] of [[.36,.48],[.62,.47],[.89,.46]]){
+            ctx.fillStyle='rgba(255,216,156,.16)';
+            ctx.beginPath();
+            for(const [dx,dy] of [[0,0],[-.074,.049],[-.029,.035],[-.048,.083],[-.009,.031]]) ctx.lineTo((x+dx)*w,(y+dy)*h);
+            ctx.fill();
+          }
+          // 5) Distant Valley Mist Ribbon
+          const mist1 = ctx.createLinearGradient(0, h * 0.53, 0, h * 0.68);
+          mist1.addColorStop(0, 'rgba(233, 193, 118, 0.18)');
+          mist1.addColorStop(1, 'rgba(22, 27, 42, 0)');
+          ctx.fillStyle = mist1;
+          ctx.fillRect(0, h * 0.53, w, h * 0.15);
+
+          // 6) Midground Mountain Ridges with Sunlit Left Flanks
+          const midLeftGrad = ctx.createLinearGradient(0, h * 0.52, w * 0.5, h * 0.78);
+          midLeftGrad.addColorStop(0, '#2C3046');
+          midLeftGrad.addColorStop(1, '#14192B');
+          drawRidge([
+            [0.0, 0.64], [0.16, 0.55], [0.32, 0.62], [0.46, 0.57], [0.64, 0.67], [1.0, 0.74]
+          ], midLeftGrad, 'rgba(233, 193, 118, 0.22)');
+
+          const midRightGrad = ctx.createLinearGradient(w * 0.4, h * 0.54, w, h * 0.82);
+          midRightGrad.addColorStop(0, '#24293F');
+          midRightGrad.addColorStop(1, '#101524');
+          drawRidge([
+            [0.0, 0.72], [0.35, 0.68], [0.56, 0.59], [0.74, 0.54], [0.88, 0.61], [1.0, 0.57]
+          ], midRightGrad, 'rgba(233, 193, 118, 0.20)');
+
+          // 7) Deep Valley Mist Layer
+          const mist2 = ctx.createLinearGradient(0, h * 0.66, 0, h * 0.84);
+          mist2.addColorStop(0, 'rgba(217, 196, 160, 0.10)');
+          mist2.addColorStop(1, 'rgba(9, 14, 28, 0)');
+          ctx.fillStyle = mist2;
+          ctx.fillRect(0, h * 0.66, w, h * 0.18);
+
+          // 8) Foreground Summit Overlook Plateau (Where the Viewer Stands)
+          const plateauGrad = ctx.createLinearGradient(0, h * 0.73, 0, h);
+          plateauGrad.addColorStop(0, '#161C2E');
+          plateauGrad.addColorStop(0.35, '#0E1321');
+          plateauGrad.addColorStop(1, '#090E1C');
+          drawRidge([
+            [0.0, 0.80], [0.18, 0.77], [0.36, 0.78], [0.54, 0.76],
+            [0.72, 0.74], [0.88, 0.76], [1.0, 0.79]
+          ], plateauGrad, 'rgba(233, 193, 118, 0.35)');
+
+          // Subtle Golden Trail Cresting onto the Summit Plateau
+          const trailGrad = ctx.createLinearGradient(w * 0.45, h, w * 0.72, h * 0.75);
+          trailGrad.addColorStop(0, 'rgba(233, 193, 118, 0.55)');
+          trailGrad.addColorStop(1, 'rgba(233, 193, 118, 0.12)');
+          ctx.beginPath();
+          ctx.moveTo(w * 0.44, h);
+          ctx.quadraticCurveTo(w * 0.58, h * 0.86, w * 0.73, h * 0.76);
+          ctx.lineTo(w * 0.76, h * 0.76);
+          ctx.quadraticCurveTo(w * 0.63, h * 0.87, w * 0.51, h);
+          ctx.closePath();
+          ctx.fillStyle = trailGrad;
+          ctx.fill();
+
+          requestAnimationFrame(renderSummit);
+        }
+
+        initStars();
+        resizeSummit();
+        window.addEventListener('resize', resizeSummit);
+        requestAnimationFrame(renderSummit);
+      }
+
+      // ---------------------------------------------------------
+      // 2. Ambient Golden Dust & Click Burst Particles
+      // ---------------------------------------------------------
+      if (particleCanvas && particleCanvas.getContext) {
+        const pctx = particleCanvas.getContext('2d');
+        let pw = 0;
+        let ph = 0;
+        const motes = [];
+        const bursts = [];
+
+        function resizeParticles() {
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          pw = window.innerWidth;
+          ph = window.innerHeight;
+          particleCanvas.width = Math.floor(pw * dpr);
+          particleCanvas.height = Math.floor(ph * dpr);
+          pctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        for (let i = 0; i < 36; i++) {
+          motes.push({
+            x: Math.random(),
+            y: Math.random(),
+            vx: (Math.random() - 0.35) * 0.00025,
+            vy: -(Math.random() * 0.0002 + 0.00005),
+            r: Math.random() * 1.8 + 0.6,
+            a: Math.random() * 0.45 + 0.15
+          });
+        }
+
+        spawnGoldBurst = function (cx, cy) {
+          for (let i = 0; i < 28; i++) {
+            const angle = Math.random() * Math.PI * 2;
+            const speed = Math.random() * 2.8 + 0.8;
+            bursts.push({
+              x: cx,
+              y: cy,
+              vx: Math.cos(angle) * speed,
+              vy: Math.sin(angle) * speed - 0.6,
+              r: Math.random() * 2.4 + 1.0,
+              life: 1.0
+            });
+          }
+        };
+
+        function renderParticles() {
+          pctx.clearRect(0, 0, pw, ph);
+
+          for (let i = 0; i < motes.length; i++) {
+            const m = motes[i];
+            m.x += m.vx;
+            m.y += m.vy;
+            if (m.x > 1.05) m.x = -0.05;
+            if (m.x < -0.05) m.x = 1.05;
+            if (m.y < -0.05) m.y = 1.05;
+
+            pctx.fillStyle = 'rgba(233, 193, 118, ' + m.a + ')';
+            pctx.beginPath();
+            pctx.arc(m.x * pw, m.y * ph, m.r, 0, Math.PI * 2);
+            pctx.fill();
+          }
+
+          for (let j = bursts.length - 1; j >= 0; j--) {
+            const b = bursts[j];
+            b.x += b.vx;
+            b.y += b.vy;
+            b.vy += 0.03;
+            b.life -= 0.022;
+            if (b.life <= 0) {
+              bursts.splice(j, 1);
+              continue;
+            }
+            pctx.fillStyle = 'rgba(233, 193, 118, ' + (b.life * 0.85).toFixed(3) + ')';
+            pctx.beginPath();
+            pctx.arc(b.x, b.y, b.r * b.life, 0, Math.PI * 2);
+            pctx.fill();
+          }
+
+          requestAnimationFrame(renderParticles);
+        }
+
+        resizeParticles();
+        window.addEventListener('resize', resizeParticles);
+        requestAnimationFrame(renderParticles);
+      }
+
+      // ---------------------------------------------------------
+      // 3. Summit Sign & Interactive Horizons Map Logic
+      // ---------------------------------------------------------
+      let opener;
+      function openMap(triggerEl) {
+        opener = triggerEl;
+        if (triggerEl && spawnGoldBurst) {
+          const rect = triggerEl.getBoundingClientRect();
+          spawnGoldBurst(rect.left + rect.width / 2, rect.top + rect.height / 2);
+        }
+        if (mapPanel) {
+          mapPanel.hidden = false;
+          document.body.style.overflow = 'hidden';
+          [...document.body.children].filter(el => !el.contains(mapPanel)).forEach(el => el.inert = true);
+          closeHorizonsBtn.focus();
+          if (openHorizonsBtn) openHorizonsBtn.setAttribute('aria-expanded', 'true');
+        }
+      }
+
+      function closeMap() {
+        if (mapPanel) {
+          mapPanel.hidden = true;
+          document.body.style.overflow = '';
+          [...document.body.children].forEach(el => el.inert = false);
+          opener?.focus();
+          if (openHorizonsBtn) openHorizonsBtn.setAttribute('aria-expanded', 'false');
+        }
+      }
+
+      if (openHorizonsBtn) {
+        openHorizonsBtn.addEventListener('click', function () {
+          openMap(openHorizonsBtn);
+        });
+      }
+      if (footerHorizonsBtn) {
+        footerHorizonsBtn.addEventListener('click', function () {
+          openMap(footerHorizonsBtn);
+        });
+      }
+      if (closeHorizonsBtn) {
+        closeHorizonsBtn.addEventListener('click', closeMap);
+      }
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && mapPanel && !mapPanel.hidden) {
+          closeMap();
+        }
+      });
+
+      const pathNodes = Array.from(document.querySelectorAll('.map-node-group'));
+      const pathTabs = Array.from(document.querySelectorAll('.path-tab'));
+      const trailLines = [
+        document.getElementById('trail-0'),
+        document.getElementById('trail-1'),
+        document.getElementById('trail-2'),
+        document.getElementById('trail-3')
+      ];
+      const eyebrowEl = document.getElementById('path-eyebrow');
+      const titleEl = document.getElementById('path-title');
+      const descEl = document.getElementById('path-desc');
+      const focusEl = document.getElementById('path-focus');
+
+      const relief=document.getElementById('relief');
+      for(const [cx,cy,radius] of [[270,54,144],[480,110,117],[624,332,151],[268,279,112],[88,348,78]]){
+        for(let r=12;r<radius;r+=9){
+          const contour=document.createElementNS('http://www.w3.org/2000/svg','path');
+          let d='';
+          for(let k=0;k<96;k++){
+            const a=k*Math.PI/48;
+            const v=r*(1+.13*Math.cos(3*a+cy)+.075*Math.sin(5*a+cx)+.03*Math.cos(9*a));
+            d+=(k?'L':'M')+(cx+v*Math.cos(a)).toFixed(1)+' '+(cy+.78*v*Math.sin(a)).toFixed(1);
+          }
+          contour.setAttribute('d',d+'Z');
+          relief.append(contour);
+        }
+      }
+      trailLines.forEach((line,i)=>{
+        line.style.cursor='pointer';
+        line.addEventListener('click',()=>selectPath(i));
+      });
+      function selectPath(idx) {
+        const item = pathData[idx];
+        if (!item) return;
+
+        if (eyebrowEl) eyebrowEl.textContent = item.eyebrow;
+        if (titleEl) titleEl.textContent = item.title;
+        if (descEl) descEl.textContent = item.desc;
+        if (focusEl) focusEl.textContent = item.focus;
+
+        trailLines.forEach(function (line, i) {
+          if (!line) return;
+          if (i === idx) {
+            line.setAttribute('stroke', '#E9C176');
+            line.setAttribute('stroke-width', '3');
+            line.removeAttribute('stroke-dasharray');
+            line.setAttribute('opacity', '1');
+          } else {
+            line.setAttribute('stroke', '#9A8F80');
+            line.setAttribute('stroke-width', '2');
+            line.setAttribute('stroke-dasharray', '6 5');
+            line.setAttribute('opacity', '0.65');
+          }
+        });
+
+        pathNodes.forEach(function (node, i) {
+          const ring = node.querySelector('.map-node-ring');
+          const numText = node.querySelectorAll('text')[0];
+          const labelText = node.querySelectorAll('text')[1];
+          if (i === idx) {
+            if (ring) {
+              ring.setAttribute('fill', '#E9C176');
+              ring.setAttribute('stroke', '#F4EFE6');
+            }
+            if (numText) numText.setAttribute('fill', '#261900');
+            if (labelText) labelText.setAttribute('fill', '#F4EFE6');
+          } else {
+            if (ring) {
+              ring.setAttribute('fill', '#1A1F2E');
+              ring.setAttribute('stroke', '#C5A059');
+            }
+            if (numText) numText.setAttribute('fill', '#E9C176');
+            if (labelText) labelText.setAttribute('fill', '#D1C5B4');
+          }
+        });
+
+        pathTabs.forEach(function (tab, i) {
+          if (i === idx) {
+            tab.classList.add('border-primary', 'bg-primary', 'text-on-primary');
+            tab.classList.remove('border-outline-variant', 'bg-surface', 'text-on-surface-variant');
+          } else {
+            tab.classList.remove('border-primary', 'bg-primary', 'text-on-primary');
+            tab.classList.add('border-outline-variant', 'bg-surface', 'text-on-surface-variant');
+          }
+        });
+      }
+
+      pathNodes.forEach(function (node) {
+        node.addEventListener('click', function () {
+          const idx = parseInt(node.getAttribute('data-path-index'), 10);
+          if (!isNaN(idx)) selectPath(idx);
+        });
+        node.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            const idx = parseInt(node.getAttribute('data-path-index'), 10);
+            if (!isNaN(idx)) selectPath(idx);
+          }
+        });
+      });
+
+      pathTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          const idx = parseInt(tab.getAttribute('data-path-tab'), 10);
+          if (!isNaN(idx)) selectPath(idx);
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
